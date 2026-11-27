@@ -1,0 +1,5 @@
+cve,kelemahan,n_laporan,domain_sumber,aturan,perlu_ditinjau
+CVE-2025-4008,CWE-306,3,"trendmicro.com, f5.com, beelzebub.ai",A3,
+CVE-2024-12847,CWE-306,2,"trendmicro.com, beelzebub.ai",A3,
+CVE-2017-10271,CWE-306,1,beelzebub.ai,A3,"multilaporan, multidomain"
+CVE-2019-9082,CWE-306,1,f5.com,A3,"multilaporan, multidomain"

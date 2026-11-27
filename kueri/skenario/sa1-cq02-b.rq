@@ -1,0 +1,21 @@
+# SA1, CQ2 berbukti: kelompok penyerang untuk CVE-2025-8088 yang dimuat lebih dari satu laporan, dengan κ, ν, tingkat, dan status aturan A1/A2.
+PREFIX ev: <http://example.org/tesis/ev#>
+PREFIX exp: <http://example.org/tesis/exp#>
+PREFIX attack: <http://w3id.org/sepses/vocab/ref/attack#>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX cve: <http://w3id.org/sepses/vocab/ref/cve#>
+PREFIX cwe: <http://w3id.org/sepses/vocab/ref/cwe#>
+PREFIX capec: <http://w3id.org/sepses/vocab/ref/capec#>
+PREFIX cpe: <http://w3id.org/sepses/vocab/ref/cpe#>
+PREFIX kev: <http://w3id.org/sepses/vocab/ref/kev#>
+PREFIX r: <http://w3id.org/sepses/resource/cve/>
+PREFIX res: <http://example.org/tesis/resource/>
+SELECT ?aktor ?kappa ?nu ?tingkat (GROUP_CONCAT(DISTINCT STRAFTER(STR(?st), "#"); separator=", ") AS ?status) WHERE {
+  ?rel a ev:EvidencedRelationship ; attack:hasSourceRef ?a ; attack:hasTargetRef r:CVE-2025-8088 ;
+       attack:relationshipType "targets" ; ev:corroboration ?kappa ; ev:evidenceLevel ?tingkat .
+  OPTIONAL { ?rel ev:sourceDomainDiversity ?nu }
+  ?a a attack:AdversaryGroup ; dct:title ?aktor .
+  FILTER(?kappa >= 2)
+  OPTIONAL { ?p a ev:PairStatus ; attack:hasSourceRef ?a ; attack:hasTargetRef r:CVE-2025-8088 ; ev:status ?st }
+} GROUP BY ?aktor ?kappa ?nu ?tingkat

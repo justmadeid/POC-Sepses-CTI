@@ -1,0 +1,171 @@
+{
+ "mesin": "graphdb",
+ "triple": {
+  "tbox": 343,
+  "abox-sampel": 88607,
+  "abox-cuplikan": 22020,
+  "eksperimen": 186
+ },
+ "kev": {
+  "entri_kev": 92,
+  "Unknown": 60,
+  "Known": 32
+ },
+ "detik_aturan": {
+  "a1-multilaporan": 0.15,
+  "a2-multidomain": 0.13,
+  "a3-kandidat-cpe": 0.65,
+  "a3-kandidat-capec": 0.34,
+  "a4-perlu-ditinjau": 0.38
+ },
+ "turunan": {
+  "multilaporan (A1)": {
+   "hasil": 70,
+   "acuan": 70,
+   "cocok": true
+  },
+  "multidomain (A2)": {
+   "hasil": 56,
+   "acuan": 56,
+   "cocok": true
+  },
+  "kandidat CPE (A3)": {
+   "hasil": 2718,
+   "acuan": 2718,
+   "cocok": true
+  },
+  "kandidat CAPEC (A3)": {
+   "hasil": 1288,
+   "acuan": 1288,
+   "cocok": true
+  },
+  "perlu ditinjau (A4a + A4b)": {
+   "hasil": 6408,
+   "acuan": 6408,
+   "cocok": true
+  },
+  "triple graf turunan": {
+   "hasil": 33545,
+   "acuan": 33545,
+   "cocok": true
+  }
+ },
+ "kueri": {
+  "SA1-CQ1-a": {
+   "berkas": "kueri/skenario/sa1-cq01-a.rq",
+   "baris": 6,
+   "detik": 0.01,
+   "sama_dengan_acuan": true
+  },
+  "SA1-CQ1-b": {
+   "berkas": "kueri/skenario/sa1-cq01-b.rq",
+   "baris": 7,
+   "detik": 0.01,
+   "sama_dengan_acuan": true
+  },
+  "SA1-CQ2-a": {
+   "berkas": "kueri/skenario/sa1-cq02-a.rq",
+   "baris": 6,
+   "detik": 0.0,
+   "sama_dengan_acuan": true
+  },
+  "SA1-CQ2-b": {
+   "berkas": "kueri/skenario/sa1-cq02-b.rq",
+   "baris": 1,
+   "detik": 0.01,
+   "sama_dengan_acuan": true
+  },
+  "SA1-CQ5-b": {
+   "berkas": "kueri/skenario/sa1-cq05-b.rq",
+   "baris": 1,
+   "detik": 0.01,
+   "sama_dengan_acuan": true
+  },
+  "SA1-CQ7-a": {
+   "berkas": "kueri/skenario/sa1-cq07-a.rq",
+   "baris": 48,
+   "detik": 0.01,
+   "sama_dengan_acuan": true
+  },
+  "SA1-CQ7-b": {
+   "berkas": "kueri/skenario/sa1-cq07-b.rq",
+   "baris": 16,
+   "detik": 0.01,
+   "sama_dengan_acuan": true
+  },
+  "SA2-Blok-b": {
+   "berkas": "kueri/skenario/sa2-blok-b.rq",
+   "baris": 6,
+   "detik": 0.01,
+   "sama_dengan_acuan": true
+  },
+  "SA2-CQ3-a": {
+   "berkas": "kueri/skenario/sa2-cq03-a.rq",
+   "baris": 11,
+   "detik": 0.0,
+   "sama_dengan_acuan": true
+  },
+  "SA2-CQ3-b": {
+   "berkas": "kueri/skenario/sa2-cq03-b.rq",
+   "baris": 11,
+   "detik": 0.0,
+   "sama_dengan_acuan": true
+  },
+  "SA2-CQ10-a": {
+   "berkas": "kueri/skenario/sa2-cq10-a.rq",
+   "baris": 1,
+   "detik": 0.01,
+   "sama_dengan_acuan": true
+  },
+  "SA2-CQ10-b": {
+   "berkas": "kueri/skenario/sa2-cq10-b.rq",
+   "baris": 1,
+   "detik": 0.01,
+   "sama_dengan_acuan": true
+  },
+  "SA2-CQ11-b": {
+   "berkas": "kueri/skenario/sa2-cq11-b.rq",
+   "baris": 1,
+   "detik": 0.0,
+   "sama_dengan_acuan": true
+  },
+  "SA3-CQ12-a": {
+   "berkas": "kueri/skenario/sa3-cq12-a.rq",
+   "baris": 3,
+   "detik": 0.0,
+   "sama_dengan_acuan": true
+  },
+  "SA3-CQ12-b": {
+   "berkas": "kueri/skenario/sa3-cq12-b.rq",
+   "baris": 3,
+   "detik": 0.01,
+   "sama_dengan_acuan": true
+  },
+  "SA3-CQ11-b": {
+   "berkas": "kueri/skenario/sa3-cq11-b.rq",
+   "baris": 1,
+   "detik": 0.0,
+   "sama_dengan_acuan": true
+  },
+  "SA3-CQ13-b": {
+   "berkas": "kueri/skenario/sa3-cq13-b.rq",
+   "baris": 4,
+   "detik": 0.04,
+   "sama_dengan_acuan": true
+  }
+ },
+ "jawaban_diketahui": {
+  "P1 SA1 CQ1: pembanding 6 kelompok, berbukti 7 baris": true,
+  "P2 SA1 CQ2: hanya RomCom, kappa 2, nu 2, B1": true,
+  "P3 SA1 CQ5: laporan 11 Agustus 2025 sebelum KEV": true,
+  "P4 SA1 CQ7: CVE-2025-8088 dan RomCom pada B1": true,
+  "P5 SA2 blok: 55 relasi teknik-CVE lengkap tak-trivial": true,
+  "P6 SA2 CQ3: 11 teknik, semuanya B0 dari satu laporan": true,
+  "P7 SA2 CQ10: 159 CPE dan 52 CAPEC, menjadi 0 dengan saringan B1": true,
+  "P8 SA2 CQ11: 0 jalur B1": true,
+  "P9 SA3 CQ12: 3 kelompok, 1 bertingkat B1": true,
+  "P10 SA3 CQ11: jalur B1 RondoDoX menjangkau CPE": true,
+  "P11 SA3 CQ13: 4 jalur, 2 lolos kebijakan multilaporan": true
+ },
+ "detik_total": 3.3
+}

@@ -1,0 +1,7 @@
+relasi,jenis_sumber,jenis_sasaran,asal_struktural,n
+targets,Technique,CVE,CompleteNontrivial,55
+uses,AdversaryGroup,Technique,CompleteAmbiguous,11
+uses,Malware,Technique,CompleteAmbiguous,11
+targets,Malware,CVE,CompleteAmbiguous,5
+targets,AdversaryGroup,CVE,CompleteAmbiguous,5
+uses,AdversaryGroup,Malware,CompleteAmbiguous,1

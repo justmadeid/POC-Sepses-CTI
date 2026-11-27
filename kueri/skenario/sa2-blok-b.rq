@@ -1,0 +1,21 @@
+# SA2: isi laporan "Mass Scanning and Exploit Campaigns" per pasangan jenis dan asal struktural (blok perkalian silang).
+PREFIX ev: <http://example.org/tesis/ev#>
+PREFIX exp: <http://example.org/tesis/exp#>
+PREFIX attack: <http://w3id.org/sepses/vocab/ref/attack#>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX cve: <http://w3id.org/sepses/vocab/ref/cve#>
+PREFIX cwe: <http://w3id.org/sepses/vocab/ref/cwe#>
+PREFIX capec: <http://w3id.org/sepses/vocab/ref/capec#>
+PREFIX cpe: <http://w3id.org/sepses/vocab/ref/cpe#>
+PREFIX kev: <http://w3id.org/sepses/vocab/ref/kev#>
+PREFIX r: <http://w3id.org/sepses/resource/cve/>
+PREFIX res: <http://example.org/tesis/resource/>
+SELECT ?relasi ?jenis_sumber ?jenis_sasaran ?asal_struktural (COUNT(?rel) AS ?n) WHERE {
+  ?l dct:title "Mass Scanning and Exploit Campaigns" .
+  ?rel ev:reportedIn ?l ; attack:relationshipType ?relasi ; ev:structuralOrigin ?so ;
+       attack:hasSourceRef ?s ; attack:hasTargetRef ?o .
+  ?s a ?ts . ?o a ?to .
+  BIND(STRAFTER(STR(?ts), "#") AS ?jenis_sumber) BIND(STRAFTER(STR(?to), "#") AS ?jenis_sasaran)
+  BIND(STRAFTER(STR(?so), "#") AS ?asal_struktural)
+} GROUP BY ?relasi ?jenis_sumber ?jenis_sasaran ?asal_struktural ORDER BY DESC(?n)

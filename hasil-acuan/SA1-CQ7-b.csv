@@ -1,0 +1,17 @@
+cve,aktor,tingkat,masuk_kev,ransomware
+CVE-2021-41773,RondoDoX,http://example.org/tesis/ev#B1,2021-11-03,Known
+CVE-2021-42013,RondoDoX,http://example.org/tesis/ev#B1,2021-11-03,Known
+CVE-2023-34362,Clop,http://example.org/tesis/ev#B1,2023-06-02,Known
+CVE-2023-46805,DragonForce,http://example.org/tesis/ev#B1,2024-01-10,Known
+CVE-2023-46805,Salt Typhoon,http://example.org/tesis/ev#B1,2024-01-10,Known
+CVE-2024-21412,DragonForce,http://example.org/tesis/ev#B1,2024-02-13,Known
+CVE-2024-21887,DragonForce,http://example.org/tesis/ev#B1,2024-01-10,Known
+CVE-2024-21887,Salt Typhoon,http://example.org/tesis/ev#B1,2024-01-10,Known
+CVE-2024-4577,Wang Duo Yu,http://example.org/tesis/ev#B1,2024-06-12,Known
+CVE-2025-49704,"Linen Typhoon, Violet Typhoon, Storm-2603",http://example.org/tesis/ev#B1,2025-07-22,Known
+CVE-2025-49704,Storm-2603,http://example.org/tesis/ev#B1,2025-07-22,Known
+CVE-2025-49706,"Linen Typhoon, Violet Typhoon, Storm-2603",http://example.org/tesis/ev#B1,2025-07-22,Known
+CVE-2025-49706,Storm-2603,http://example.org/tesis/ev#B1,2025-07-22,Known
+CVE-2025-53770,"Linen Typhoon, Violet Typhoon, Storm-2603",http://example.org/tesis/ev#B1,2025-07-20,Known
+CVE-2025-53770,Storm-2603,http://example.org/tesis/ev#B1,2025-07-20,Known
+CVE-2025-8088,RomCom,http://example.org/tesis/ev#B1,2025-08-12,Known

@@ -1,0 +1,22 @@
+# SA1, CQ7 berbukti: CVE di KEV bertanda dipakai ransomware, yang dikaitkan dengan kelompok penyerang pada tingkat B1 ke atas.
+# Penanda ransomware dari graf poc-kev (katalog CISA KEV 2026.08.27, properti SEPSES).
+PREFIX ev: <http://example.org/tesis/ev#>
+PREFIX exp: <http://example.org/tesis/exp#>
+PREFIX attack: <http://w3id.org/sepses/vocab/ref/attack#>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX cve: <http://w3id.org/sepses/vocab/ref/cve#>
+PREFIX cwe: <http://w3id.org/sepses/vocab/ref/cwe#>
+PREFIX capec: <http://w3id.org/sepses/vocab/ref/capec#>
+PREFIX cpe: <http://w3id.org/sepses/vocab/ref/cpe#>
+PREFIX kev: <http://w3id.org/sepses/vocab/ref/kev#>
+PREFIX r: <http://w3id.org/sepses/resource/cve/>
+PREFIX res: <http://example.org/tesis/resource/>
+SELECT DISTINCT ?cve ?aktor ?tingkat ?masuk_kev ?ransomware WHERE {
+  ?c kev:hasEntry ?e ; dct:identifier ?cve . ?e kev:dateAdded ?masuk_kev ; kev:knownRansomwareCampaignUse ?ransomware .
+  FILTER(?ransomware = "Known")
+  ?rel a ev:EvidencedRelationship ; attack:hasSourceRef ?a ; attack:hasTargetRef ?c ;
+       attack:relationshipType "targets" ; ev:evidenceLevel ?tingkat .
+  FILTER(?tingkat IN (ev:B1, ev:B2, ev:B3))
+  ?a a attack:AdversaryGroup ; dct:title ?aktor .
+} ORDER BY ?cve ?aktor

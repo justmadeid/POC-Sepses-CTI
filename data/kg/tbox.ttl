@@ -1,0 +1,229 @@
+# Kosakata relasi berbukti (T-box) — versi 0.1, 16 November 2026
+# Dasar: ontology/kerangka-kosakata.md (disetujui mahasiswa 16 November 2026; DEC-011).
+# Setiap istilah baru membawa tiga anotasi: CQ yang membutuhkannya, definisi di Bab III, dan padanan STIX 2.1.
+# Namespace sementara (K5). Tidak ada aksioma yang ditujukan untuk reasoner; repositori memakai ruleset kosong.
+
+@prefix ev:     <http://example.org/tesis/ev#> .
+@prefix owl:    <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
+@prefix dct:    <http://purl.org/dc/terms/> .
+@prefix prov:   <http://www.w3.org/ns/prov#> .
+@prefix attack: <http://w3id.org/sepses/vocab/ref/attack#> .
+@prefix cve:    <http://w3id.org/sepses/vocab/ref/cve#> .
+@prefix cwe:    <http://w3id.org/sepses/vocab/ref/cwe#> .
+@prefix capec:  <http://w3id.org/sepses/vocab/ref/capec#> .
+@prefix cpe:    <http://w3id.org/sepses/vocab/ref/cpe#> .
+@prefix kev:    <http://w3id.org/sepses/vocab/ref/kev#> .
+
+<http://example.org/tesis/ev> a owl:Ontology ;
+    rdfs:label "Kosakata relasi berbukti untuk integrasi CTI ke SEPSES KG"@id ,
+               "Evidenced-relationship vocabulary for CTI integration into the SEPSES KG"@en ;
+    rdfs:comment "Memperluas simpul relasi SEPSES (attack:Relationship) dengan keterangan bukti per relasi dan kesimpulan turunan berjejak. Purwarupa penelitian tesis; belum stabil."@id ;
+    owl:versionInfo "0.1" ;
+    dct:created "2026-11-16"^^xsd:date .
+
+# ------------------------------------------------------------------ anotasi ketertelusuran
+ev:requiredByCQ a owl:AnnotationProperty ;
+    rdfs:label "dibutuhkan oleh CQ"@id ;
+    rdfs:comment "Competency question (Bab IV, Tabel 4.4) yang membutuhkan istilah ini."@id .
+ev:definedIn a owl:AnnotationProperty ;
+    rdfs:label "didefinisikan di"@id ;
+    rdfs:comment "Definisi atau tabel di Bab III yang menjadi dasar istilah ini."@id .
+ev:stixCounterpart a owl:AnnotationProperty ;
+    rdfs:label "padanan STIX 2.1"@id ;
+    rdfs:comment "Objek atau properti STIX 2.1 yang menjadi asal nilai; 'tidak ada' bila istilah ini tidak punya padanan."@id .
+
+# ------------------------------------------------------------------ istilah yang dipakai ulang
+# Dideklarasikan ulang tanpa aksioma tambahan agar berkas ini dapat dibuka mandiri.
+# Keberadaannya di SEPSES diperiksa pada endpoint publik, 16 November 2026 (kerangka bagian 2).
+# Domain dan range resminya belum dibaca dari berkas ontologi SEPSES, sehingga tidak dinyatakan di sini.
+attack:Relationship   a owl:Class ; rdfs:isDefinedBy <http://w3id.org/sepses/vocab/ref/attack> .
+attack:AdversaryGroup a owl:Class ; rdfs:isDefinedBy <http://w3id.org/sepses/vocab/ref/attack> ; ev:stixCounterpart "intrusion-set" .
+attack:Technique      a owl:Class ; rdfs:isDefinedBy <http://w3id.org/sepses/vocab/ref/attack> ; ev:stixCounterpart "attack-pattern" .
+attack:Malware        a owl:Class ; rdfs:isDefinedBy <http://w3id.org/sepses/vocab/ref/attack> ; ev:stixCounterpart "malware" .
+cve:CVE               a owl:Class ; rdfs:isDefinedBy <http://w3id.org/sepses/vocab/ref/cve> ; ev:stixCounterpart "vulnerability (bernama CVE)" .
+cwe:CWE               a owl:Class ; rdfs:isDefinedBy <http://w3id.org/sepses/vocab/ref/cwe> .
+capec:CAPEC           a owl:Class ; rdfs:isDefinedBy <http://w3id.org/sepses/vocab/ref/capec> .
+cpe:CPE               a owl:Class ; rdfs:isDefinedBy <http://w3id.org/sepses/vocab/ref/cpe> .
+kev:KEVEntry          a owl:Class ; rdfs:isDefinedBy <http://w3id.org/sepses/vocab/ref/kev> .
+
+attack:hasSourceRef     a owl:ObjectProperty ;   rdfs:isDefinedBy <http://w3id.org/sepses/vocab/ref/attack> ; ev:stixCounterpart "relationship.source_ref" .
+attack:hasTargetRef     a owl:ObjectProperty ;   rdfs:isDefinedBy <http://w3id.org/sepses/vocab/ref/attack> ; ev:stixCounterpart "relationship.target_ref" .
+attack:relationshipType a owl:DatatypeProperty ; rdfs:isDefinedBy <http://w3id.org/sepses/vocab/ref/attack> ; ev:stixCounterpart "relationship.relationship_type" .
+cve:hasCPE    a owl:ObjectProperty ; rdfs:isDefinedBy <http://w3id.org/sepses/vocab/ref/cve> .
+cve:hasCWE    a owl:ObjectProperty ; rdfs:isDefinedBy <http://w3id.org/sepses/vocab/ref/cve> .
+cwe:hasCAPEC  a owl:ObjectProperty ; rdfs:isDefinedBy <http://w3id.org/sepses/vocab/ref/cwe> .
+kev:hasEntry  a owl:ObjectProperty ; rdfs:isDefinedBy <http://w3id.org/sepses/vocab/ref/kev> .
+kev:dateAdded a owl:DatatypeProperty ; rdfs:isDefinedBy <http://w3id.org/sepses/vocab/ref/kev> .
+kev:knownRansomwareCampaignUse a owl:DatatypeProperty ; rdfs:isDefinedBy <http://w3id.org/sepses/vocab/ref/kev> .
+# Dipakai ulang tanpa deklarasi: dct:identifier, dct:title, dct:issued, dct:created, prov:wasDerivedFrom, rdfs:label.
+
+# ------------------------------------------------------------------ kelas baru
+ev:EvidencedRelationship a owl:Class ;
+    rdfs:subClassOf attack:Relationship ;
+    rdfs:label "relasi berbukti"@id , "evidenced relationship"@en ;
+    rdfs:comment "Satu kemunculan relasi (s, p, o) di dalam satu laporan, beserta keterangan buktinya. Relasi yang sama dari dua laporan menghasilkan dua simpul."@id ;
+    ev:definedIn "Bab III, Definisi 3.2" ;
+    ev:requiredByCQ "CQ1, CQ2, CQ3, CQ4, CQ5, CQ6, CQ7, CQ9, CQ10, CQ11, CQ12, CQ13" ;
+    ev:stixCounterpart "relationship yang tercantum pada report.object_refs" .
+
+ev:Report a owl:Class ;
+    rdfs:label "laporan"@id , "report"@en ;
+    rdfs:comment "Laporan CTI yang memuat relasi. Padanan pada SEPSES tidak ditemukan."@id ;
+    ev:definedIn "Bab III, Definisi 3.1 dan 3.2 (r)" ;
+    ev:requiredByCQ "CQ1, CQ5, CQ9, CQ13" ;
+    ev:stixCounterpart "report" .
+
+ev:DerivedConclusion a owl:Class ;
+    rdfs:label "kesimpulan turunan"@id , "derived conclusion"@en ;
+    rdfs:comment "Pernyataan yang dibentuk aturan dari fakta tersimpan. Selalu membawa aturan (ev:rule) dan premis (prov:wasDerivedFrom)."@id ;
+    ev:definedIn "Bab III, Definisi 3.5" ;
+    ev:requiredByCQ "CQ13" ;
+    ev:stixCounterpart "tidak ada" .
+
+ev:PairStatus a owl:Class ;
+    rdfs:subClassOf ev:DerivedConclusion ;
+    rdfs:label "status pasangan"@id , "pair status"@en ;
+    rdfs:comment "Kesimpulan bahwa sebuah pasangan (s, o) memenuhi suatu kebijakan bukti. Ujung pasangan ditunjuk dengan attack:hasSourceRef dan attack:hasTargetRef."@id ;
+    ev:definedIn "Bab III, Tabel 3.2 (A1, A2)" ;
+    ev:requiredByCQ "CQ2, CQ4, CQ13" ;
+    ev:stixCounterpart "tidak ada" .
+
+ev:Candidate a owl:Class ;
+    rdfs:subClassOf ev:DerivedConclusion ;
+    rdfs:label "kandidat investigasi"@id , "investigation candidate"@en ;
+    rdfs:comment "Satu jalur penyerang → CVE → sasaran (produk atau pola serangan). Bukan pernyataan bahwa penyerang menyerang sasaran itu."@id ;
+    ev:definedIn "Bab III, Definisi 3.4 dan Tabel 3.2 (A3)" ;
+    ev:requiredByCQ "CQ10, CQ11, CQ12, CQ13" ;
+    ev:stixCounterpart "tidak ada" .
+
+# ------------------------------------------------------------------ himpunan nilai
+ev:EvidenceLevel a owl:Class ;
+    rdfs:label "tingkat bukti"@id , "evidence level"@en ;
+    rdfs:comment "Kebijakan turunan atas koroborasi dan jenis sumber; urutannya B0 < B1 < B2 < B3."@id ;
+    ev:definedIn "Bab III, Definisi 3.3" ; ev:requiredByCQ "CQ3, CQ7, CQ10, CQ11, CQ12" ; ev:stixCounterpart "tidak ada" ;
+    owl:oneOf ( ev:B0 ev:B1 ev:B2 ev:B3 ) .
+ev:B0 a owl:NamedIndividual , ev:EvidenceLevel ; rdfs:label "B0" ; rdfs:comment "Dimuat tepat satu laporan (κ = 1)."@id .
+ev:B1 a owl:NamedIndividual , ev:EvidenceLevel ; rdfs:label "B1" ; rdfs:comment "Dimuat dua laporan atau lebih (κ ≥ 2)."@id .
+ev:B2 a owl:NamedIndividual , ev:EvidenceLevel ; rdfs:label "B2" ; rdfs:comment "Dinyatakan pada teks sumber. Hanya diketahui dari anotasi; bukan keluaran sistem."@id .
+ev:B3 a owl:NamedIndividual , ev:EvidenceLevel ; rdfs:label "B3" ; rdfs:comment "Berasal dari sumber resmi."@id .
+
+ev:StructuralOrigin a owl:Class ;
+    rdfs:label "asal struktural"@id , "structural origin"@en ;
+    rdfs:comment "Kelas blok tempat relasi muncul di dalam laporannya."@id ;
+    ev:definedIn "Bab III, Definisi 3.1 dan 3.3 (σ)" ; ev:requiredByCQ "CQ3, CQ9" ; ev:stixCounterpart "tidak ada" ;
+    owl:oneOf ( ev:CompleteNontrivial ev:CompleteAmbiguous ev:Partial ) .
+ev:CompleteNontrivial a owl:NamedIndividual , ev:StructuralOrigin ; rdfs:label "lengkap tak-trivial"@id ;
+    rdfs:comment "Blok memuat semua pasangan yang mungkin dan kedua sisinya beranggota dua atau lebih: perkalian silang."@id .
+ev:CompleteAmbiguous a owl:NamedIndividual , ev:StructuralOrigin ; rdfs:label "lengkap ambigu"@id ;
+    rdfs:comment "Blok memuat semua pasangan yang mungkin, tetapi salah satu sisinya beranggota satu."@id .
+ev:Partial a owl:NamedIndividual , ev:StructuralOrigin ; rdfs:label "sebagian"@id ;
+    rdfs:comment "Blok memuat sebagian saja dari pasangan yang mungkin."@id .
+
+ev:Policy a owl:Class ;
+    rdfs:label "kebijakan bukti"@id , "evidence policy"@en ;
+    rdfs:comment "Syarat yang harus dipenuhi tautan penyerang–kerentanan agar jalurnya lolos."@id ;
+    ev:definedIn "Bab III, Tabel 3.2; Bab IV, skenario S2b" ; ev:requiredByCQ "CQ11, CQ13" ; ev:stixCounterpart "tidak ada" ;
+    owl:oneOf ( ev:MultiReport ev:MultiDomain ) .
+ev:MultiReport a owl:NamedIndividual , ev:Policy ; rdfs:label "multilaporan"@id ; rdfs:comment "κ ≥ 2."@id .
+ev:MultiDomain a owl:NamedIndividual , ev:Policy ; rdfs:label "multidomain"@id ; rdfs:comment "ν ≥ 2."@id .
+
+ev:Rule a owl:Class ;
+    rdfs:label "aturan turunan"@id , "derivation rule"@en ;
+    ev:definedIn "Bab III, Tabel 3.2" ; ev:requiredByCQ "CQ13" ; ev:stixCounterpart "tidak ada" ;
+    owl:oneOf ( ev:A1 ev:A2 ev:A3 ev:A4a ev:A4b ev:A5 ) .
+ev:A1  a owl:NamedIndividual , ev:Rule ; rdfs:label "A1" ;  rdfs:comment "Pasangan dengan κ ≥ 2 berstatus multilaporan."@id .
+ev:A2  a owl:NamedIndividual , ev:Rule ; rdfs:label "A2" ;  rdfs:comment "Pasangan dengan ν ≥ 2 berstatus multidomain."@id .
+ev:A3  a owl:NamedIndividual , ev:Rule ; rdfs:label "A3" ;  rdfs:comment "Setiap jalur penyerang → CVE → sasaran menjadi kandidat investigasi."@id .
+ev:A4a a owl:NamedIndividual , ev:Rule ; rdfs:label "A4a" ; rdfs:comment "Kandidat yang tautan penyerang–CVE-nya ber-κ < 2 perlu ditinjau."@id .
+ev:A4b a owl:NamedIndividual , ev:Rule ; rdfs:label "A4b" ; rdfs:comment "Kandidat yang tautan penyerang–CVE-nya ber-ν < 2 perlu ditinjau."@id .
+ev:A5  a owl:NamedIndividual , ev:Rule ; rdfs:label "A5" ;  rdfs:comment "CVE yang tercatat di KEV terkonfirmasi resmi; tidak mengubah status tautan penyerang–CVE."@id .
+
+# ------------------------------------------------------------------ properti baru: keterangan bukti pada relasi
+ev:reportedIn a owl:ObjectProperty ;
+    rdfs:domain ev:EvidencedRelationship ; rdfs:range ev:Report ;
+    rdfs:label "dimuat di"@id , "reported in"@en ;
+    rdfs:comment "Laporan yang memuat kemunculan relasi ini."@id ;
+    ev:definedIn "Bab III, Definisi 3.2 (r)" ; ev:requiredByCQ "CQ1, CQ5, CQ9" ; ev:stixCounterpart "report.object_refs (arah dibalik)" .
+
+ev:structuralOrigin a owl:ObjectProperty ;
+    rdfs:domain ev:EvidencedRelationship ; rdfs:range ev:StructuralOrigin ;
+    rdfs:label "asal struktural"@id , "structural origin"@en ;
+    ev:definedIn "Bab III, Definisi 3.3 (σ)" ; ev:requiredByCQ "CQ3, CQ9" ; ev:stixCounterpart "tidak ada" .
+
+ev:corroboration a owl:DatatypeProperty ;
+    rdfs:domain ev:EvidencedRelationship ; rdfs:range xsd:integer ;
+    rdfs:label "koroborasi"@id , "corroboration"@en ;
+    rdfs:comment "Banyaknya laporan di korpus yang memuat pasangan (s, p, o) yang sama. Nilainya sama pada semua kemunculan pasangan itu."@id ;
+    ev:definedIn "Bab III, Definisi 3.3 (κ, persamaan 3.4)" ; ev:requiredByCQ "CQ2, CQ4" ; ev:stixCounterpart "tidak ada" .
+
+ev:sourceDomainDiversity a owl:DatatypeProperty ;
+    rdfs:domain ev:EvidencedRelationship ; rdfs:range xsd:integer ;
+    rdfs:label "keragaman domain sumber"@id , "source-domain diversity"@en ;
+    rdfs:comment "Banyaknya kelompok laporan yang tidak berbagi domain tulisan asal. Ukuran keragaman, bukan kemandirian sumber."@id ;
+    ev:definedIn "Bab III, Definisi 3.3 (ν, persamaan 3.5)" ; ev:requiredByCQ "CQ13" ; ev:stixCounterpart "tidak ada" .
+
+ev:evidenceLevel a owl:ObjectProperty ;
+    rdfs:domain ev:EvidencedRelationship ; rdfs:range ev:EvidenceLevel ;
+    rdfs:label "tingkat bukti"@id , "evidence level"@en ;
+    ev:definedIn "Bab III, Definisi 3.3 (β)" ; ev:requiredByCQ "CQ3, CQ7, CQ10, CQ11, CQ12" ; ev:stixCounterpart "tidak ada" .
+
+ev:sourceDomain a owl:DatatypeProperty ;
+    rdfs:domain ev:Report ; rdfs:range xsd:string ;
+    rdfs:label "domain sumber"@id , "source domain"@en ;
+    rdfs:comment "Domain tulisan asal yang dirujuk laporan."@id ;
+    ev:definedIn "Bab III, Definisi 3.3" ; ev:requiredByCQ "CQ13" ; ev:stixCounterpart "report.external_references[].url (diambil domainnya)" .
+
+# ------------------------------------------------------------------ properti baru: kesimpulan turunan dan jejaknya
+ev:rule a owl:ObjectProperty ;
+    rdfs:domain ev:DerivedConclusion ; rdfs:range ev:Rule ;
+    rdfs:label "aturan"@id , "rule"@en ;
+    rdfs:comment "Aturan yang menghasilkan kesimpulan ini. Premisnya dinyatakan dengan prov:wasDerivedFrom."@id ;
+    ev:definedIn "Bab III, Definisi 3.5" ; ev:requiredByCQ "CQ13" ; ev:stixCounterpart "tidak ada" .
+
+ev:status a owl:ObjectProperty ;
+    rdfs:domain ev:PairStatus ; rdfs:range ev:Policy ;
+    rdfs:label "status"@id , "status"@en ;
+    rdfs:comment "Kebijakan yang dipenuhi pasangan."@id ;
+    ev:definedIn "Bab III, Tabel 3.2 (A1, A2)" ; ev:requiredByCQ "CQ2, CQ13" ; ev:stixCounterpart "tidak ada" .
+
+ev:actor a owl:ObjectProperty ;
+    rdfs:domain ev:Candidate ; rdfs:range attack:AdversaryGroup ;
+    rdfs:label "penyerang"@id , "actor"@en ;
+    ev:definedIn "Bab III, Definisi 3.4" ; ev:requiredByCQ "CQ10, CQ11, CQ12, CQ13" ; ev:stixCounterpart "tidak ada" .
+
+ev:via a owl:ObjectProperty ;
+    rdfs:domain ev:Candidate ; rdfs:range cve:CVE ;
+    rdfs:label "melalui kerentanan"@id , "via"@en ;
+    ev:definedIn "Bab III, Definisi 3.4" ; ev:requiredByCQ "CQ10, CQ11, CQ12, CQ13" ; ev:stixCounterpart "tidak ada" .
+
+ev:viaWeakness a owl:ObjectProperty ;
+    rdfs:domain ev:Candidate ; rdfs:range cwe:CWE ;
+    rdfs:label "melalui kelemahan"@id , "via weakness"@en ;
+    rdfs:comment "Hanya pada jalur menuju pola serangan (CVE → CWE → CAPEC)."@id ;
+    ev:definedIn "Bab III, Definisi 3.4" ; ev:requiredByCQ "CQ10, CQ13" ; ev:stixCounterpart "tidak ada" .
+
+ev:reaches a owl:ObjectProperty ;
+    rdfs:domain ev:Candidate ;
+    rdfs:label "menjangkau"@id , "reaches"@en ;
+    rdfs:comment "Sasaran di ujung jalur: produk (cpe:CPE) atau pola serangan (capec:CAPEC). Range tidak dinyatakan karena dua kelas."@id ;
+    ev:definedIn "Bab III, Definisi 3.4" ; ev:requiredByCQ "CQ10, CQ11, CQ12, CQ13" ; ev:stixCounterpart "tidak ada" .
+
+ev:reviewRequired a owl:ObjectProperty ;
+    rdfs:domain ev:Candidate ; rdfs:range ev:Policy ;
+    rdfs:label "perlu ditinjau menurut"@id , "review required under"@en ;
+    rdfs:comment "Kebijakan yang tidak dipenuhi tautan penyerang–CVE pada jalur ini. Berlaku di dalam cuplikan data; bukan pernyataan bahwa tautan itu salah."@id ;
+    ev:definedIn "Bab III, Tabel 3.2 (A4a, A4b)" ; ev:requiredByCQ "CQ11, CQ13" ; ev:stixCounterpart "tidak ada" .
+
+# ------------------------------------------------------------------ properti baru: triple langsung (kondisi pembanding)
+ev:uses a owl:ObjectProperty ;
+    rdfs:label "memakai"@id , "uses"@en ;
+    rdfs:comment "Triple langsung hasil pemetaan lugas (skenario S1). Tidak membawa bukti; dipertahankan agar kueri lama tetap berjalan."@id ;
+    ev:definedIn "Bab III, Subbab 3.2 (pemetaan lugas); Bab IV, skenario S1" ; ev:requiredByCQ "CQ1 dan CQ10 pada kondisi pembanding" ; ev:stixCounterpart "relationship dengan relationship_type = uses" .
+
+ev:targets a owl:ObjectProperty ;
+    rdfs:label "menargetkan"@id , "targets"@en ;
+    rdfs:comment "Triple langsung hasil pemetaan lugas (skenario S1). Tidak membawa bukti; dipertahankan agar kueri lama tetap berjalan."@id ;
+    ev:definedIn "Bab III, Subbab 3.2 (pemetaan lugas); Bab IV, skenario S1" ; ev:requiredByCQ "CQ1 dan CQ10 pada kondisi pembanding" ; ev:stixCounterpart "relationship dengan relationship_type = targets" .

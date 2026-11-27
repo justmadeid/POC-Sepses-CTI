@@ -1,0 +1,19 @@
+# SA3, CQ13 (dari EXP-07 demo d5; perlu_ditinjau dihitung di subkueri agar sama di rdflib dan GraphDB): jawaban "RondoDoX terkait CAPEC-12" diperoleh lewat jalur, laporan, domain sumber, dan aturan apa?
+# Kolom perlu_ditinjau kosong berarti tautan penyerang-CVE pada jalur itu memenuhi kedua kebijakan.
+PREFIX ev: <http://example.org/tesis/ev#>
+PREFIX attack: <http://w3id.org/sepses/vocab/ref/attack#>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX r: <http://w3id.org/sepses/resource/cve/>
+SELECT ?cve ?kelemahan (COUNT(DISTINCT ?lap) AS ?n_laporan) (GROUP_CONCAT(DISTINCT ?d; separator=", ") AS ?domain_sumber)
+       ?aturan (SAMPLE(?pt) AS ?perlu_ditinjau) WHERE {
+  ?k a ev:Candidate ; ev:actor ?a ; ev:via ?c ; ev:viaWeakness ?w ; ev:reaches ?x ; ev:rule ?r ; prov:wasDerivedFrom ?occ .
+  ?a dct:title "RondoDoX" . ?x rdfs:label "CAPEC-12" .
+  ?c dct:identifier ?cve . ?w rdfs:label ?kelemahan . ?r rdfs:label ?aturan .
+  ?occ ev:reportedIn ?lap .
+  OPTIONAL { ?lap ev:sourceDomain ?d }
+  OPTIONAL { { SELECT ?k (GROUP_CONCAT(DISTINCT ?kl; separator=", ") AS ?pt) WHERE {
+                 ?k a ev:Candidate ; ev:reviewRequired ?keb . ?keb rdfs:label ?kl } GROUP BY ?k } }
+} GROUP BY ?k ?cve ?kelemahan ?aturan ORDER BY DESC(?n_laporan) ?cve

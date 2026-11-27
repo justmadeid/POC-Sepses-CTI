@@ -1,0 +1,14 @@
+# SA1, CQ2 pembanding (S1): triple langsung tidak membawa jumlah laporan; yang dapat ditanyakan hanya ada atau tidaknya kaitan.
+PREFIX ev: <http://example.org/tesis/ev#>
+PREFIX exp: <http://example.org/tesis/exp#>
+PREFIX attack: <http://w3id.org/sepses/vocab/ref/attack#>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX cve: <http://w3id.org/sepses/vocab/ref/cve#>
+PREFIX cwe: <http://w3id.org/sepses/vocab/ref/cwe#>
+PREFIX capec: <http://w3id.org/sepses/vocab/ref/capec#>
+PREFIX cpe: <http://w3id.org/sepses/vocab/ref/cpe#>
+PREFIX kev: <http://w3id.org/sepses/vocab/ref/kev#>
+PREFIX r: <http://w3id.org/sepses/resource/cve/>
+PREFIX res: <http://example.org/tesis/resource/>
+SELECT DISTINCT ?aktor WHERE { ?a a attack:AdversaryGroup ; ev:targets r:CVE-2025-8088 ; dct:title ?aktor . }

@@ -1,0 +1,2785 @@
+{
+    "type": "bundle",
+    "id": "bundle--ad168e89-ce55-43d4-b5de-326bf0b24c45",
+    "objects": [
+        {
+            "id": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "spec_version": "2.1",
+            "identity_class": "organization",
+            "name": "AlienVault",
+            "created": "2026-03-05T09:31:52.650Z",
+            "modified": "2026-08-28T22:43:32.815Z",
+            "x_opencti_id": "76cb8c47-a19c-4651-8aa8-415ef90a2fd5",
+            "x_opencti_type": "Organization",
+            "type": "identity"
+        },
+        {
+            "type": "marking-definition",
+            "spec_version": "2.1",
+            "id": "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9",
+            "created": "2017-01-20T00:00:00.000Z",
+            "definition_type": "tlp",
+            "name": "TLP:CLEAR",
+            "definition": {
+                "tlp": "clear"
+            }
+        },
+        {
+            "id": "report--1132e387-85c4-5ff2-9cf3-9793c360ae62",
+            "spec_version": "2.1",
+            "revoked": false,
+            "confidence": 100,
+            "created": "2025-05-16T08:51:13.169Z",
+            "modified": "2026-08-29T00:01:04.415Z",
+            "name": "Mass Scanning and Exploit Campaigns",
+            "description": "Trustwave SpiderLabs has identified ongoing malicious activities originating from Proton66 ASN, including vulnerability scanning, exploit attempts, and phishing campaigns. The investigation revealed connections between Proton66 and bulletproof hosting services advertised on underground forums. Mass scanning and exploit campaigns targeting multiple sectors were observed, with technology and financial organizations being the most common targets. A specific IP address linked to SuperBlack ransomware operators was found distributing critical exploits. The analysis also uncovered a potential rebranding of underground hosting services and shifts in IP addresses between different ASNs, suggesting relationships between providers.",
+            "report_types": [
+                "threat-report"
+            ],
+            "published": "2025-05-16T08:51:13.169Z",
+            "x_opencti_workflow_id": "b2880300-0dc7-4066-aad3-abeba6f239dc",
+            "labels": [
+                "bulletproof hosting",
+                "critical vulnerabilities",
+                "cve-2024-10914",
+                "cve-2024-41713",
+                "cve-2024-55591",
+                "cve-2025-0108",
+                "cve-2025-24472",
+                "exploit campaigns",
+                "mass scanning",
+                "ransomware",
+                "superblack",
+                "underground forums",
+                "vulnerability exploitation"
+            ],
+            "external_references": [
+                {
+                    "source_name": "AlienVault",
+                    "url": "https://www.trustwave.com/en-us/resources/blogs/spiderlabs-blog/proton66-part-1-mass-scanning-and-exploit-campaigns/"
+                },
+                {
+                    "source_name": "AlienVault",
+                    "url": "https://otx.alienvault.com/pulse/6826fc812336b76524ceb0b1",
+                    "external_id": "6826fc812336b76524ceb0b1"
+                }
+            ],
+            "x_opencti_id": "0017dba4-b54d-48cf-a45a-727fdec83e41",
+            "x_opencti_type": "Report",
+            "type": "report",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "object_refs": [
+                "attack-pattern--11c4608f-1ccc-523c-9077-ab3a9a1f120e",
+                "attack-pattern--1cbf6f84-28e3-5d69-a77f-57e56896d150",
+                "attack-pattern--52be38c2-7fe3-519b-a508-47905abf54ed",
+                "attack-pattern--54d0a3b7-e762-5d0e-9be6-e411fc44afe6",
+                "attack-pattern--6d1b58a3-5555-5aeb-aafd-cb4954959403",
+                "attack-pattern--818a415b-8800-512c-8165-bd3a6bc4fb81",
+                "attack-pattern--9c791f68-2f7c-5afc-ad8e-f67307edefd6",
+                "attack-pattern--d041e624-3991-5138-9544-d3ba2ce68ff7",
+                "attack-pattern--d6f7cbdd-188c-5618-a40d-eb149477cfa6",
+                "attack-pattern--f19988ae-759e-51a5-b4ce-3b1f922d97cf",
+                "attack-pattern--f9a2e379-c31f-5405-8206-bf777685109d",
+                "identity--283d4ea0-b6f1-5421-bdab-117a33fdb2b7",
+                "identity--3b7bc57f-b0b6-5dc2-a816-6406ae1d6da1",
+                "identity--4554d2f3-c3dc-5f35-84ee-544eed1fded5",
+                "identity--9d697b63-6ae0-5ddb-ae26-e3d6e03302e1",
+                "identity--a3a1e23d-8249-575e-86d4-2d691b08802d",
+                "identity--dcacaabc-1244-51fd-8e75-59f4a6fe0aad",
+                "intrusion-set--3e7c14c4-636b-57b8-bd6a-c807820811ee",
+                "malware--bd2a08ce-4f6f-5670-a028-b1a0917b98a5",
+                "relationship--000d755c-2f25-51ab-bafc-c78ad358b35f",
+                "relationship--077b48ce-6bdd-52ad-a411-3fdba642d714",
+                "relationship--08433531-a9df-5f79-8c7c-3f7e47d265f5",
+                "relationship--08470f93-4f98-58f9-9b46-6b6cea6592f4",
+                "relationship--0bd676e2-8def-54ed-9789-bbbb9dec5d30",
+                "relationship--0ddf9a84-dc35-5b96-bdc8-5c7d55c1f105",
+                "relationship--1190bb1f-bbf8-5ab7-ab13-4cfa9b06ef2f",
+                "relationship--14d8ccf3-62fb-50b5-8f4a-6e27af155779",
+                "relationship--1861db0d-6d84-5125-9685-4d62b2dfd346",
+                "relationship--18c627f3-fe43-5fa0-b300-c30459a58ea4",
+                "relationship--1bbe38ae-4146-525a-a5e5-baa1f9512dcc",
+                "relationship--1c4c37c6-6456-5051-a1bf-d2274025941f",
+                "relationship--1c9669e9-7a88-50ab-8b4f-bc0693709f4a",
+                "relationship--2018951a-4cdf-5440-86ec-3672007cc129",
+                "relationship--21741500-dfdb-5042-b577-3873418d20f6",
+                "relationship--22563989-2fc5-57ec-8ff3-78e4ec1beed7",
+                "relationship--251c094c-e99d-5e29-afb9-7651e9b25c88",
+                "relationship--2733167f-9e83-529f-a05c-7bc005576310",
+                "relationship--28685d0e-6bbc-58e7-86ce-dff7f92a2be0",
+                "relationship--2a2dcae1-8409-55ea-83a8-bcaaeb846653",
+                "relationship--2aa45861-c31b-54ac-9654-db7c90b23d99",
+                "relationship--30571221-e6d5-55ac-bc5b-3e7a4feae5c3",
+                "relationship--33d3b4b2-88f9-580d-a8b5-9c378d786ead",
+                "relationship--3b97d0ae-29c3-5d2e-a659-bf7ec1f53b86",
+                "relationship--3d3a57cb-34cd-57c2-9454-59c87de41192",
+                "relationship--3eb3eb28-0c4c-535e-9ebf-896b3f394b83",
+                "relationship--4688fd7c-2504-556d-b978-6ca2d15658a6",
+                "relationship--47ad9a4b-c575-5d8f-b5bd-8951aa9a7436",
+                "relationship--48d1ab11-e513-5c3c-b015-3ba01371861f",
+                "relationship--4df39836-a9cc-55fb-9c53-7791b12b473f",
+                "relationship--4feb1dde-e428-5d11-848f-4a8a452bce92",
+                "relationship--504aae85-90fd-5ac8-96cc-7ff6c5418b37",
+                "relationship--59895129-7545-5e63-9db2-ae18655de0ea",
+                "relationship--5b3e63cc-210c-5124-8077-0b00a668054f",
+                "relationship--63fafbc0-debb-5dc6-9ab6-9cd84a6923af",
+                "relationship--6780cc51-d551-5f47-b280-1232cd8d6f40",
+                "relationship--69a768ef-1277-5762-abbd-0956a2380d36",
+                "relationship--6b88ab60-94fb-515f-821d-a8d3438909d7",
+                "relationship--6f27dbdd-9df1-5d95-822c-e3c8f5b27dd4",
+                "relationship--72d8685a-d887-5fb6-9771-bdcd66879a4e",
+                "relationship--7388775a-125e-5b57-a84d-20d8d8385969",
+                "relationship--75b07fb6-2146-5d1b-a319-94e1492d3c46",
+                "relationship--75e64928-ed3e-5508-8704-17a36f7af4f3",
+                "relationship--78080ab8-6c41-5b89-bc94-87dab3105fa8",
+                "relationship--7ac33f29-ad5e-570e-8088-b2f816ddf17d",
+                "relationship--7bcf1cef-337a-5175-8562-bd786271ccce",
+                "relationship--7cdf528c-4ef9-5f55-9fb9-5297f2e431e7",
+                "relationship--7d54a328-026a-524f-94d5-4a9735aa6d10",
+                "relationship--813df17b-07d2-57f5-a899-c593469cdbd4",
+                "relationship--82358623-8a34-5023-8696-96477cd8b4e5",
+                "relationship--82ea2c74-819b-5d47-ab31-08d417ab18de",
+                "relationship--847fcceb-15a8-529e-bd49-4d97aebbef96",
+                "relationship--865482bf-3b72-5194-b045-78512a3cc4fd",
+                "relationship--883e925b-3246-5805-815b-ba1e27701cfd",
+                "relationship--891c598c-521e-5c6a-b8b1-89bb9c4083f4",
+                "relationship--8bced23f-3901-52e4-86bc-9b8515219c03",
+                "relationship--914a1649-79bf-5aa0-8e08-7226526da64f",
+                "relationship--95cddfc8-697d-51a2-beb4-374523e77586",
+                "relationship--99722b5f-793f-53b0-9a6a-8135616739cf",
+                "relationship--9a3fcbc0-19ff-5812-a3b6-fd5a9601ab74",
+                "relationship--9a7405fc-10e0-5840-b3b1-f5223a993370",
+                "relationship--9a96064b-99c8-58e9-aaf6-2b4313b2b9d6",
+                "relationship--9b1e96e4-d433-5c01-ac78-c822affc8624",
+                "relationship--9bcfa588-c66a-57be-98ec-6b694d88fad3",
+                "relationship--a130e8c2-88fa-563a-b55b-1e3b8b44cb49",
+                "relationship--adae040d-7aed-5f9b-9a0a-241f8e5a2793",
+                "relationship--b031f909-3b72-569a-ba0a-b84e4c9d146d",
+                "relationship--b05a20a8-a829-5d89-9abc-5be549ecc159",
+                "relationship--b128dc8b-26c4-563a-af2a-f1a2d88c8500",
+                "relationship--b4b32791-d33f-5e54-ac4d-6db22f288887",
+                "relationship--b8077a54-ade1-50ad-ad58-1cb325654a08",
+                "relationship--baf6bf91-da9b-538c-8a02-3374c009f36c",
+                "relationship--bdab1c8d-ca2f-5d61-9b03-e311656dda97",
+                "relationship--c1b86623-c8fa-5869-baa1-b16732d62e43",
+                "relationship--c582ba0e-05f3-57e7-9bb9-cceab63f87c4",
+                "relationship--c68fa9ed-a700-55b6-903c-a76431fdbdd6",
+                "relationship--cb4bd5cc-6c01-5fee-a104-9c8744718cb8",
+                "relationship--ce4b24b9-9d21-5944-837c-3e7202684c91",
+                "relationship--d0d99799-3b2a-5f94-a7ce-aa0bda6003b8",
+                "relationship--d29cb270-1599-5e52-863a-d72f5ae6f9f8",
+                "relationship--d4103002-3ccc-566f-8c38-8a39f64c85f7",
+                "relationship--d6a0a751-dcdf-57dd-8401-369422a5401d",
+                "relationship--d6a62b7b-6065-51fb-8182-e69f5af79ad4",
+                "relationship--d840cba1-453e-597d-8a8a-43aa684aec90",
+                "relationship--d9e0dd72-106b-52a1-9f60-27a270bc7b4c",
+                "relationship--da209fe6-3ab0-5be6-a4bd-8585ce9c964b",
+                "relationship--da2b0899-efc0-5ae3-81cf-21f0924d505a",
+                "relationship--e08475c4-3edb-5d93-a9d6-9e510afe0da5",
+                "relationship--e08f65ef-fdb6-533a-a21a-96a9144dbe04",
+                "relationship--e2693c36-2399-5138-bfad-e9e90f96bc10",
+                "relationship--e51183c0-0e29-5636-9ee4-3d92ebdac3fc",
+                "relationship--e7f1aaa4-3e5e-5873-81a4-9b2323cbc541",
+                "relationship--eccb0616-5ed6-5369-8b0e-eb2d19266559",
+                "relationship--ee0114fc-d8c7-5a77-a181-b211caac44d2",
+                "relationship--f2ce33ec-006f-50c5-808f-03d44ff09854",
+                "relationship--f741a7be-f74d-520a-8028-4a42d0c30ff3",
+                "relationship--f80cec0e-b3cd-5306-8b93-6d578c2e9ad0",
+                "relationship--f9169546-e94f-5577-814f-fff05da3a127",
+                "relationship--fc7a2f71-c321-574f-b02d-103493871202",
+                "relationship--feb29836-a76b-5953-8100-1e9805b170b3",
+                "vulnerability--2b7fe3ef-7fb9-51a9-b2af-4442c87db7ba",
+                "vulnerability--8f1d33f0-95af-5eb6-9873-46cfc50df452",
+                "vulnerability--d3782200-203f-5f9e-9a79-31ca1e6b29fa",
+                "vulnerability--e3e0c8c6-ab16-5280-873e-34e3959498e6",
+                "vulnerability--e6fb2099-cb43-5b3d-99ec-bc58bfc8f666"
+            ]
+        },
+        {
+            "id": "attack-pattern--11c4608f-1ccc-523c-9077-ab3a9a1f120e",
+            "spec_version": "2.1",
+            "revoked": false,
+            "confidence": 100,
+            "created": "2026-03-05T09:36:25.446Z",
+            "modified": "2026-08-28T22:43:49.172Z",
+            "name": "T1490",
+            "x_mitre_id": "T1490",
+            "external_references": [
+                {
+                    "source_name": "mitre-attack",
+                    "url": "https://attack.mitre.org/techniques/T1490",
+                    "external_id": "T1490"
+                }
+            ],
+            "x_opencti_id": "0a6872c2-8f43-49e7-a5e1-e1498e5853f5",
+            "x_opencti_type": "Attack-Pattern",
+            "type": "attack-pattern",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "id": "attack-pattern--1cbf6f84-28e3-5d69-a77f-57e56896d150",
+            "spec_version": "2.1",
+            "revoked": false,
+            "confidence": 100,
+            "created": "2026-03-05T09:36:11.664Z",
+            "modified": "2026-08-28T22:44:07.237Z",
+            "name": "T1083",
+            "x_mitre_id": "T1083",
+            "external_references": [
+                {
+                    "source_name": "mitre-attack",
+                    "url": "https://attack.mitre.org/techniques/T1083",
+                    "external_id": "T1083"
+                }
+            ],
+            "x_opencti_id": "a88f9597-9da5-4d27-98ac-bb92fc81e0be",
+            "x_opencti_type": "Attack-Pattern",
+            "type": "attack-pattern",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "id": "attack-pattern--52be38c2-7fe3-519b-a508-47905abf54ed",
+            "spec_version": "2.1",
+            "revoked": false,
+            "confidence": 100,
+            "created": "2026-03-05T09:36:11.661Z",
+            "modified": "2026-08-28T22:43:55.173Z",
+            "name": "T1005",
+            "x_mitre_id": "T1005",
+            "external_references": [
+                {
+                    "source_name": "mitre-attack",
+                    "url": "https://attack.mitre.org/techniques/T1005",
+                    "external_id": "T1005"
+                }
+            ],
+            "x_opencti_id": "415093bf-fca2-4a07-b7bb-35ac51a8a083",
+            "x_opencti_type": "Attack-Pattern",
+            "type": "attack-pattern",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "id": "attack-pattern--54d0a3b7-e762-5d0e-9be6-e411fc44afe6",
+            "spec_version": "2.1",
+            "revoked": false,
+            "confidence": 100,
+            "created": "2026-03-05T09:36:25.445Z",
+            "modified": "2026-08-28T22:43:53.180Z",
+            "name": "T1486",
+            "x_mitre_id": "T1486",
+            "external_references": [
+                {
+                    "source_name": "mitre-attack",
+                    "url": "https://attack.mitre.org/techniques/T1486",
+                    "external_id": "T1486"
+                }
+            ],
+            "x_opencti_id": "f39cd2c5-24cf-401a-a37d-9a2831cd7a62",
+            "x_opencti_type": "Attack-Pattern",
+            "type": "attack-pattern",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "id": "attack-pattern--6d1b58a3-5555-5aeb-aafd-cb4954959403",
+            "spec_version": "2.1",
+            "revoked": false,
+            "confidence": 100,
+            "created": "2026-03-05T09:36:25.445Z",
+            "modified": "2026-08-28T22:43:42.309Z",
+            "name": "T1078",
+            "x_mitre_id": "T1078",
+            "external_references": [
+                {
+                    "source_name": "mitre-attack",
+                    "url": "https://attack.mitre.org/techniques/T1078",
+                    "external_id": "T1078"
+                }
+            ],
+            "x_opencti_id": "5ed72d03-2dc8-4f12-887f-d17e1b020d12",
+            "x_opencti_type": "Attack-Pattern",
+            "type": "attack-pattern",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "id": "attack-pattern--818a415b-8800-512c-8165-bd3a6bc4fb81",
+            "spec_version": "2.1",
+            "revoked": false,
+            "confidence": 100,
+            "created": "2026-03-05T09:36:25.442Z",
+            "modified": "2026-08-28T22:44:08.497Z",
+            "name": "T1567",
+            "x_mitre_id": "T1567",
+            "external_references": [
+                {
+                    "source_name": "mitre-attack",
+                    "url": "https://attack.mitre.org/techniques/T1567",
+                    "external_id": "T1567"
+                }
+            ],
+            "x_opencti_id": "10687659-af90-4c2f-bd5f-d90cd9b0cf6b",
+            "x_opencti_type": "Attack-Pattern",
+            "type": "attack-pattern",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "id": "attack-pattern--9c791f68-2f7c-5afc-ad8e-f67307edefd6",
+            "spec_version": "2.1",
+            "revoked": false,
+            "confidence": 100,
+            "created": "2026-03-05T09:36:35.992Z",
+            "modified": "2026-08-28T22:43:56.077Z",
+            "name": "T1190",
+            "x_mitre_id": "T1190",
+            "external_references": [
+                {
+                    "source_name": "mitre-attack",
+                    "url": "https://attack.mitre.org/techniques/T1190",
+                    "external_id": "T1190"
+                }
+            ],
+            "x_opencti_id": "79ceca0a-cf3e-4091-9b83-db4163446881",
+            "x_opencti_type": "Attack-Pattern",
+            "type": "attack-pattern",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "id": "attack-pattern--d041e624-3991-5138-9544-d3ba2ce68ff7",
+            "spec_version": "2.1",
+            "revoked": false,
+            "confidence": 100,
+            "created": "2026-03-05T09:36:11.664Z",
+            "modified": "2026-08-28T22:43:48.549Z",
+            "name": "T1566",
+            "x_mitre_id": "T1566",
+            "external_references": [
+                {
+                    "source_name": "mitre-attack",
+                    "url": "https://attack.mitre.org/techniques/T1566",
+                    "external_id": "T1566"
+                }
+            ],
+            "x_opencti_id": "a74099b7-e133-45ca-8d0b-d8ec158ec099",
+            "x_opencti_type": "Attack-Pattern",
+            "type": "attack-pattern",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "type": "marking-definition",
+            "spec_version": "2.1",
+            "id": "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da",
+            "created": "2017-01-20T00:00:00.000Z",
+            "definition_type": "tlp",
+            "name": "TLP:GREEN",
+            "definition": {
+                "tlp": "green"
+            }
+        },
+        {
+            "id": "attack-pattern--d6f7cbdd-188c-5618-a40d-eb149477cfa6",
+            "spec_version": "2.1",
+            "revoked": false,
+            "confidence": 100,
+            "created": "2026-03-05T09:36:23.563Z",
+            "modified": "2026-08-28T22:44:09.521Z",
+            "name": "T1082",
+            "x_mitre_id": "T1082",
+            "external_references": [
+                {
+                    "source_name": "mitre-attack",
+                    "url": "https://attack.mitre.org/techniques/T1082",
+                    "external_id": "T1082"
+                }
+            ],
+            "x_opencti_id": "07c7facb-9041-4454-8012-5e0b452c0d73",
+            "x_opencti_type": "Attack-Pattern",
+            "type": "attack-pattern",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da"
+            ]
+        },
+        {
+            "id": "attack-pattern--f19988ae-759e-51a5-b4ce-3b1f922d97cf",
+            "spec_version": "2.1",
+            "revoked": false,
+            "confidence": 100,
+            "created": "2026-03-05T09:42:39.864Z",
+            "modified": "2026-08-28T22:43:58.593Z",
+            "name": "T1595",
+            "x_mitre_id": "T1595",
+            "external_references": [
+                {
+                    "source_name": "mitre-attack",
+                    "url": "https://attack.mitre.org/techniques/T1595",
+                    "external_id": "T1595"
+                }
+            ],
+            "x_opencti_id": "40ab0303-1b09-4f6d-abad-14c51db29fb7",
+            "x_opencti_type": "Attack-Pattern",
+            "type": "attack-pattern",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "id": "attack-pattern--f9a2e379-c31f-5405-8206-bf777685109d",
+            "spec_version": "2.1",
+            "revoked": false,
+            "confidence": 100,
+            "created": "2026-03-05T09:36:25.441Z",
+            "modified": "2026-08-28T22:43:59.990Z",
+            "name": "T1133",
+            "x_mitre_id": "T1133",
+            "external_references": [
+                {
+                    "source_name": "mitre-attack",
+                    "url": "https://attack.mitre.org/techniques/T1133",
+                    "external_id": "T1133"
+                }
+            ],
+            "x_opencti_id": "004f1b01-3d8d-4a21-a35a-09895de4b76c",
+            "x_opencti_type": "Attack-Pattern",
+            "type": "attack-pattern",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "id": "identity--283d4ea0-b6f1-5421-bdab-117a33fdb2b7",
+            "spec_version": "2.1",
+            "revoked": false,
+            "confidence": 100,
+            "created": "2023-11-19T00:56:33.391Z",
+            "modified": "2026-08-30T00:20:41.866Z",
+            "identity_class": "class",
+            "name": "Finance",
+            "description": "Public and private entities involved in the allocation of assets and liabilities over space and time.",
+            "x_opencti_aliases": [
+                "Financial Industry (FI)",
+                "Financial-Services"
+            ],
+            "x_opencti_id": "bdd687b8-7803-4575-89d7-d74703693eea",
+            "x_opencti_type": "Sector",
+            "type": "identity",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "id": "identity--3b7bc57f-b0b6-5dc2-a816-6406ae1d6da1",
+            "spec_version": "2.1",
+            "revoked": false,
+            "confidence": 100,
+            "created": "2023-11-19T00:56:33.395Z",
+            "modified": "2026-08-30T00:21:03.101Z",
+            "identity_class": "class",
+            "name": "Manufacturing",
+            "description": "Private entities transforming and selling goods, products and equipment which are not included in other activity sectors.",
+            "x_opencti_aliases": [
+                "industrial",
+                "ICS",
+                "Industrial Control Systems"
+            ],
+            "x_opencti_id": "0b685ae0-ecba-40ae-b7c5-8b87c1d9174b",
+            "x_opencti_type": "Sector",
+            "type": "identity",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "id": "identity--4554d2f3-c3dc-5f35-84ee-544eed1fded5",
+            "spec_version": "2.1",
+            "revoked": false,
+            "confidence": 100,
+            "created": "2023-11-19T00:56:33.393Z",
+            "modified": "2026-08-30T00:20:46.697Z",
+            "identity_class": "class",
+            "name": "Health",
+            "description": "Public and private entities involved in research, services and manufacturing activities related to public health.",
+            "x_opencti_aliases": [
+                "Healthcare"
+            ],
+            "x_opencti_id": "ba596b2d-01f5-437b-af6d-f2454d2966ed",
+            "x_opencti_type": "Sector",
+            "type": "identity",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "id": "identity--9d697b63-6ae0-5ddb-ae26-e3d6e03302e1",
+            "spec_version": "2.1",
+            "revoked": false,
+            "confidence": 100,
+            "created": "2023-11-19T00:56:33.392Z",
+            "modified": "2026-08-30T00:20:43.790Z",
+            "identity_class": "class",
+            "name": "Government and administrations",
+            "description": "Civilian government institutions and administrations of the executive and legislative branches. The diplomatic and judicial branches are not included.",
+            "x_opencti_aliases": [
+                "Election",
+                "Voting",
+                "Government"
+            ],
+            "x_opencti_id": "1981551f-f80d-4802-a6b5-89d3aeea3998",
+            "x_opencti_type": "Sector",
+            "type": "identity",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "id": "identity--a3a1e23d-8249-575e-86d4-2d691b08802d",
+            "spec_version": "2.1",
+            "revoked": false,
+            "confidence": 100,
+            "created": "2023-11-19T00:56:33.395Z",
+            "modified": "2026-08-30T00:21:10.441Z",
+            "identity_class": "class",
+            "name": "Retail (distribution)",
+            "description": "Distribution and sale of goods directly to the consumer.",
+            "x_opencti_aliases": [
+                "Commercial",
+                "Retail",
+                "e-commerce",
+                "Ecommerce",
+                "commerce",
+                "Wholesale",
+                "Distribution"
+            ],
+            "x_opencti_id": "0e6aad98-6eac-41e5-8a89-030559e8dc91",
+            "x_opencti_type": "Sector",
+            "type": "identity",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "id": "identity--dcacaabc-1244-51fd-8e75-59f4a6fe0aad",
+            "spec_version": "2.1",
+            "revoked": false,
+            "confidence": 100,
+            "created": "2023-11-19T00:56:33.394Z",
+            "modified": "2026-08-30T00:20:59.129Z",
+            "identity_class": "class",
+            "name": "Technologies",
+            "description": "Private entities related to the research, development, manufacturing and distribution of electronics, softwares, computers and products related to information technologies.",
+            "x_opencti_aliases": [
+                "Cryptocurrency",
+                "Crypto",
+                "Technology",
+                "Information Security",
+                "Vulnerability Research",
+                "software",
+                "Software Development",
+                "Currency Exchange",
+                "Virtual Currency",
+                "Bitcoin",
+                "IT"
+            ],
+            "x_opencti_id": "0b8e7d70-987e-442f-a50a-bdfa7a0fdac2",
+            "x_opencti_type": "Sector",
+            "type": "identity",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "id": "intrusion-set--3e7c14c4-636b-57b8-bd6a-c807820811ee",
+            "spec_version": "2.1",
+            "revoked": false,
+            "confidence": 100,
+            "created": "2026-03-05T09:39:15.984Z",
+            "modified": "2026-08-28T22:52:45.359Z",
+            "name": "Proton66",
+            "x_opencti_id": "86f955e8-45b6-4110-8a9d-61a8616a817f",
+            "x_opencti_type": "Intrusion-Set",
+            "type": "intrusion-set",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "id": "malware--bd2a08ce-4f6f-5670-a028-b1a0917b98a5",
+            "spec_version": "2.1",
+            "revoked": false,
+            "confidence": 100,
+            "created": "2026-03-05T09:44:53.418Z",
+            "modified": "2026-08-28T22:52:55.839Z",
+            "name": "SuperBlack",
+            "is_family": false,
+            "x_opencti_id": "eec129d9-6a38-446d-bab5-cc2c41bafc59",
+            "x_opencti_type": "Malware",
+            "type": "malware",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "id": "relationship--000d755c-2f25-51ab-bafc-c78ad358b35f",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.455Z",
+            "modified": "2026-08-28T23:47:08.479Z",
+            "x_opencti_id": "6e743175-9df9-4f9f-9c30-7c229e9299fb",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "malware--bd2a08ce-4f6f-5670-a028-b1a0917b98a5",
+            "target_ref": "vulnerability--e6fb2099-cb43-5b3d-99ec-bc58bfc8f666"
+        },
+        {
+            "id": "relationship--077b48ce-6bdd-52ad-a411-3fdba642d714",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.465Z",
+            "modified": "2026-08-28T23:29:15.336Z",
+            "x_opencti_id": "9e589eed-1c17-41f9-82d5-6eb6ff6cf1aa",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--9c791f68-2f7c-5afc-ad8e-f67307edefd6",
+            "target_ref": "vulnerability--e6fb2099-cb43-5b3d-99ec-bc58bfc8f666"
+        },
+        {
+            "id": "relationship--08433531-a9df-5f79-8c7c-3f7e47d265f5",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.447Z",
+            "modified": "2026-08-28T22:53:52.247Z",
+            "x_opencti_id": "47acd2ae-2b39-4fde-9831-bb82c526866a",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "malware--bd2a08ce-4f6f-5670-a028-b1a0917b98a5",
+            "target_ref": "identity--3b7bc57f-b0b6-5dc2-a816-6406ae1d6da1"
+        },
+        {
+            "id": "relationship--08470f93-4f98-58f9-9b46-6b6cea6592f4",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.473Z",
+            "modified": "2026-08-28T23:08:39.486Z",
+            "x_opencti_id": "fc82af2e-e0ab-4efe-938e-15f4e485923a",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--1cbf6f84-28e3-5d69-a77f-57e56896d150",
+            "target_ref": "vulnerability--2b7fe3ef-7fb9-51a9-b2af-4442c87db7ba"
+        },
+        {
+            "id": "relationship--0bd676e2-8def-54ed-9789-bbbb9dec5d30",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.455Z",
+            "modified": "2026-08-28T23:05:55.375Z",
+            "x_opencti_id": "0b5f801e-cba5-4c2d-921a-b1460c030457",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "malware--bd2a08ce-4f6f-5670-a028-b1a0917b98a5",
+            "target_ref": "vulnerability--8f1d33f0-95af-5eb6-9873-46cfc50df452"
+        },
+        {
+            "id": "relationship--0ddf9a84-dc35-5b96-bdc8-5c7d55c1f105",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.474Z",
+            "modified": "2026-08-28T23:18:28.809Z",
+            "x_opencti_id": "06ed64a1-92ed-4a12-93dd-4bf6a30f3480",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--1cbf6f84-28e3-5d69-a77f-57e56896d150",
+            "target_ref": "vulnerability--8f1d33f0-95af-5eb6-9873-46cfc50df452"
+        },
+        {
+            "id": "relationship--1190bb1f-bbf8-5ab7-ab13-4cfa9b06ef2f",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.466Z",
+            "modified": "2026-08-28T23:10:16.589Z",
+            "x_opencti_id": "512a4e9f-ab62-4f25-b430-9cfca9c691e7",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--9c791f68-2f7c-5afc-ad8e-f67307edefd6",
+            "target_ref": "vulnerability--8f1d33f0-95af-5eb6-9873-46cfc50df452"
+        },
+        {
+            "id": "relationship--14d8ccf3-62fb-50b5-8f4a-6e27af155779",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.445Z",
+            "modified": "2026-08-28T22:53:49.661Z",
+            "x_opencti_id": "e5df1826-90f1-4ce3-96c2-8759fbbfb9bb",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "malware--bd2a08ce-4f6f-5670-a028-b1a0917b98a5",
+            "target_ref": "identity--dcacaabc-1244-51fd-8e75-59f4a6fe0aad"
+        },
+        {
+            "id": "relationship--1861db0d-6d84-5125-9685-4d62b2dfd346",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.475Z",
+            "modified": "2026-08-28T23:48:27.091Z",
+            "x_opencti_id": "5d69cc42-4ed8-4261-b455-6158a78c832a",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--d041e624-3991-5138-9544-d3ba2ce68ff7",
+            "target_ref": "vulnerability--d3782200-203f-5f9e-9a79-31ca1e6b29fa"
+        },
+        {
+            "id": "relationship--18c627f3-fe43-5fa0-b300-c30459a58ea4",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.463Z",
+            "modified": "2026-08-28T23:12:23.737Z",
+            "x_opencti_id": "0239b2cd-48f7-4d2b-bccc-dac7790127bd",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--52be38c2-7fe3-519b-a508-47905abf54ed",
+            "target_ref": "vulnerability--8f1d33f0-95af-5eb6-9873-46cfc50df452"
+        },
+        {
+            "id": "relationship--1bbe38ae-4146-525a-a5e5-baa1f9512dcc",
+            "spec_version": "2.1",
+            "relationship_type": "uses",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.431Z",
+            "modified": "2026-08-28T23:24:14.488Z",
+            "x_opencti_id": "8d834b3f-662d-4ce7-be39-de17ba1acbaf",
+            "x_opencti_type": "uses",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "intrusion-set--3e7c14c4-636b-57b8-bd6a-c807820811ee",
+            "target_ref": "attack-pattern--d041e624-3991-5138-9544-d3ba2ce68ff7"
+        },
+        {
+            "id": "relationship--1c4c37c6-6456-5051-a1bf-d2274025941f",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.454Z",
+            "modified": "2026-08-28T23:22:09.360Z",
+            "x_opencti_id": "13793f2e-e8f8-4ba4-a1fc-3699a896bb8f",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "malware--bd2a08ce-4f6f-5670-a028-b1a0917b98a5",
+            "target_ref": "vulnerability--2b7fe3ef-7fb9-51a9-b2af-4442c87db7ba"
+        },
+        {
+            "id": "relationship--1c9669e9-7a88-50ab-8b4f-bc0693709f4a",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.452Z",
+            "modified": "2026-08-28T23:00:27.792Z",
+            "x_opencti_id": "9cf6ba30-4a01-43fb-8c6e-71cfd8d037ed",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "intrusion-set--3e7c14c4-636b-57b8-bd6a-c807820811ee",
+            "target_ref": "vulnerability--2b7fe3ef-7fb9-51a9-b2af-4442c87db7ba"
+        },
+        {
+            "id": "relationship--2018951a-4cdf-5440-86ec-3672007cc129",
+            "spec_version": "2.1",
+            "relationship_type": "uses",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.430Z",
+            "modified": "2026-08-28T23:29:07.227Z",
+            "x_opencti_id": "a6bd0723-254c-4315-b4ec-26cd94a961f9",
+            "x_opencti_type": "uses",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "intrusion-set--3e7c14c4-636b-57b8-bd6a-c807820811ee",
+            "target_ref": "attack-pattern--f19988ae-759e-51a5-b4ce-3b1f922d97cf"
+        },
+        {
+            "id": "relationship--21741500-dfdb-5042-b577-3873418d20f6",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.464Z",
+            "modified": "2026-08-28T23:02:30.051Z",
+            "x_opencti_id": "c796c51c-ff28-428a-9882-f20a74548f03",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--9c791f68-2f7c-5afc-ad8e-f67307edefd6",
+            "target_ref": "vulnerability--d3782200-203f-5f9e-9a79-31ca1e6b29fa"
+        },
+        {
+            "id": "relationship--22563989-2fc5-57ec-8ff3-78e4ec1beed7",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.466Z",
+            "modified": "2026-08-28T23:08:43.129Z",
+            "x_opencti_id": "c11dc305-01c0-4063-b385-2564a74d2c3f",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--9c791f68-2f7c-5afc-ad8e-f67307edefd6",
+            "target_ref": "vulnerability--e3e0c8c6-ab16-5280-873e-34e3959498e6"
+        },
+        {
+            "id": "relationship--251c094c-e99d-5e29-afb9-7651e9b25c88",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.483Z",
+            "modified": "2026-08-28T23:18:38.779Z",
+            "x_opencti_id": "c8e331d7-2388-494c-8849-f8ba0141badf",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--11c4608f-1ccc-523c-9077-ab3a9a1f120e",
+            "target_ref": "vulnerability--e3e0c8c6-ab16-5280-873e-34e3959498e6"
+        },
+        {
+            "id": "relationship--2733167f-9e83-529f-a05c-7bc005576310",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.467Z",
+            "modified": "2026-08-28T23:26:23.128Z",
+            "x_opencti_id": "1cbcd396-952e-40e1-85af-34488e6489c8",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--818a415b-8800-512c-8165-bd3a6bc4fb81",
+            "target_ref": "vulnerability--2b7fe3ef-7fb9-51a9-b2af-4442c87db7ba"
+        },
+        {
+            "id": "relationship--28685d0e-6bbc-58e7-86ce-dff7f92a2be0",
+            "spec_version": "2.1",
+            "relationship_type": "uses",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.438Z",
+            "modified": "2026-08-28T23:28:10.616Z",
+            "x_opencti_id": "b2db9147-a900-43dc-9008-78c881b77213",
+            "x_opencti_type": "uses",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "malware--bd2a08ce-4f6f-5670-a028-b1a0917b98a5",
+            "target_ref": "attack-pattern--54d0a3b7-e762-5d0e-9be6-e411fc44afe6"
+        },
+        {
+            "id": "relationship--2a2dcae1-8409-55ea-83a8-bcaaeb846653",
+            "spec_version": "2.1",
+            "relationship_type": "uses",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.435Z",
+            "modified": "2026-08-28T23:21:56.290Z",
+            "x_opencti_id": "992c2cc1-a08e-4f5f-8a13-826de9a4a8f3",
+            "x_opencti_type": "uses",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "malware--bd2a08ce-4f6f-5670-a028-b1a0917b98a5",
+            "target_ref": "attack-pattern--818a415b-8800-512c-8165-bd3a6bc4fb81"
+        },
+        {
+            "id": "relationship--2aa45861-c31b-54ac-9654-db7c90b23d99",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.444Z",
+            "modified": "2026-08-28T22:53:36.736Z",
+            "x_opencti_id": "aaa44a8f-f2c3-4c51-b69e-c82ee74e8967",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "intrusion-set--3e7c14c4-636b-57b8-bd6a-c807820811ee",
+            "target_ref": "identity--a3a1e23d-8249-575e-86d4-2d691b08802d"
+        },
+        {
+            "id": "relationship--30571221-e6d5-55ac-bc5b-3e7a4feae5c3",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.479Z",
+            "modified": "2026-08-28T23:21:55.971Z",
+            "x_opencti_id": "50e9fd12-d3c7-4722-bcda-71d7ddf24a32",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--6d1b58a3-5555-5aeb-aafd-cb4954959403",
+            "target_ref": "vulnerability--8f1d33f0-95af-5eb6-9873-46cfc50df452"
+        },
+        {
+            "id": "relationship--33d3b4b2-88f9-580d-a8b5-9c378d786ead",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.482Z",
+            "modified": "2026-08-28T22:57:51.769Z",
+            "x_opencti_id": "d009e79b-0565-48f6-8658-b03d75e2960b",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--54d0a3b7-e762-5d0e-9be6-e411fc44afe6",
+            "target_ref": "vulnerability--e3e0c8c6-ab16-5280-873e-34e3959498e6"
+        },
+        {
+            "id": "relationship--3b97d0ae-29c3-5d2e-a659-bf7ec1f53b86",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.472Z",
+            "modified": "2026-08-28T23:03:42.532Z",
+            "x_opencti_id": "ba7c787e-1d89-4ad7-a17c-ed3d862a8133",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--f19988ae-759e-51a5-b4ce-3b1f922d97cf",
+            "target_ref": "vulnerability--e3e0c8c6-ab16-5280-873e-34e3959498e6"
+        },
+        {
+            "id": "relationship--3d3a57cb-34cd-57c2-9454-59c87de41192",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.477Z",
+            "modified": "2026-08-28T23:10:42.777Z",
+            "x_opencti_id": "6ffebb24-e7e3-4e18-bf40-a1623e014f0f",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--d041e624-3991-5138-9544-d3ba2ce68ff7",
+            "target_ref": "vulnerability--8f1d33f0-95af-5eb6-9873-46cfc50df452"
+        },
+        {
+            "id": "relationship--3eb3eb28-0c4c-535e-9ebf-896b3f394b83",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.460Z",
+            "modified": "2026-08-28T23:30:06.811Z",
+            "x_opencti_id": "48f4adec-6ef3-4276-8b43-41b9b57387d2",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--d6f7cbdd-188c-5618-a40d-eb149477cfa6",
+            "target_ref": "vulnerability--2b7fe3ef-7fb9-51a9-b2af-4442c87db7ba"
+        },
+        {
+            "id": "relationship--4688fd7c-2504-556d-b978-6ca2d15658a6",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.483Z",
+            "modified": "2026-08-28T23:23:47.966Z",
+            "x_opencti_id": "b1b4b23b-fac9-492c-9aa3-d31beb65b2fe",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--11c4608f-1ccc-523c-9077-ab3a9a1f120e",
+            "target_ref": "vulnerability--8f1d33f0-95af-5eb6-9873-46cfc50df452"
+        },
+        {
+            "id": "relationship--47ad9a4b-c575-5d8f-b5bd-8951aa9a7436",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.452Z",
+            "modified": "2026-08-28T22:58:38.350Z",
+            "x_opencti_id": "ab946be3-d593-4179-b86b-b10f28f04e99",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "intrusion-set--3e7c14c4-636b-57b8-bd6a-c807820811ee",
+            "target_ref": "vulnerability--e6fb2099-cb43-5b3d-99ec-bc58bfc8f666"
+        },
+        {
+            "id": "relationship--48d1ab11-e513-5c3c-b015-3ba01371861f",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.481Z",
+            "modified": "2026-08-28T23:21:23.485Z",
+            "x_opencti_id": "27acb313-236c-4ed3-99b7-fc7b33944260",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--54d0a3b7-e762-5d0e-9be6-e411fc44afe6",
+            "target_ref": "vulnerability--8f1d33f0-95af-5eb6-9873-46cfc50df452"
+        },
+        {
+            "id": "relationship--4df39836-a9cc-55fb-9c53-7791b12b473f",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.453Z",
+            "modified": "2026-08-28T23:58:54.117Z",
+            "x_opencti_id": "adf7127e-42f6-482f-bd8b-ad64847ba60d",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "intrusion-set--3e7c14c4-636b-57b8-bd6a-c807820811ee",
+            "target_ref": "vulnerability--e3e0c8c6-ab16-5280-873e-34e3959498e6"
+        },
+        {
+            "id": "relationship--4feb1dde-e428-5d11-848f-4a8a452bce92",
+            "spec_version": "2.1",
+            "relationship_type": "uses",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.437Z",
+            "modified": "2026-08-28T23:57:33.807Z",
+            "x_opencti_id": "b0834599-c0c3-4ad5-980e-1222cfed1153",
+            "x_opencti_type": "uses",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "malware--bd2a08ce-4f6f-5670-a028-b1a0917b98a5",
+            "target_ref": "attack-pattern--6d1b58a3-5555-5aeb-aafd-cb4954959403"
+        },
+        {
+            "id": "relationship--504aae85-90fd-5ac8-96cc-7ff6c5418b37",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.445Z",
+            "modified": "2026-08-28T22:53:50.306Z",
+            "x_opencti_id": "4abb176e-8a8d-4d60-b957-236fef11f228",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "malware--bd2a08ce-4f6f-5670-a028-b1a0917b98a5",
+            "target_ref": "identity--283d4ea0-b6f1-5421-bdab-117a33fdb2b7"
+        },
+        {
+            "id": "relationship--59895129-7545-5e63-9db2-ae18655de0ea",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.458Z",
+            "modified": "2026-08-28T23:06:01.281Z",
+            "x_opencti_id": "00c665d2-7462-4335-af61-7d001cee390c",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--f9a2e379-c31f-5405-8206-bf777685109d",
+            "target_ref": "vulnerability--e3e0c8c6-ab16-5280-873e-34e3959498e6"
+        },
+        {
+            "id": "relationship--5b3e63cc-210c-5124-8077-0b00a668054f",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.471Z",
+            "modified": "2026-08-28T23:31:33.820Z",
+            "x_opencti_id": "92908a66-158f-458b-9bea-e5010a14505e",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--f19988ae-759e-51a5-b4ce-3b1f922d97cf",
+            "target_ref": "vulnerability--e6fb2099-cb43-5b3d-99ec-bc58bfc8f666"
+        },
+        {
+            "id": "relationship--63fafbc0-debb-5dc6-9ab6-9cd84a6923af",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.465Z",
+            "modified": "2026-08-28T23:07:00.833Z",
+            "x_opencti_id": "fb8e9d80-92ca-4a01-b6cc-b1f893ade409",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--9c791f68-2f7c-5afc-ad8e-f67307edefd6",
+            "target_ref": "vulnerability--2b7fe3ef-7fb9-51a9-b2af-4442c87db7ba"
+        },
+        {
+            "id": "relationship--6780cc51-d551-5f47-b280-1232cd8d6f40",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.482Z",
+            "modified": "2026-08-28T23:24:07.314Z",
+            "x_opencti_id": "747db561-481b-4133-82b3-533796315d0a",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--11c4608f-1ccc-523c-9077-ab3a9a1f120e",
+            "target_ref": "vulnerability--d3782200-203f-5f9e-9a79-31ca1e6b29fa"
+        },
+        {
+            "id": "relationship--69a768ef-1277-5762-abbd-0956a2380d36",
+            "spec_version": "2.1",
+            "relationship_type": "uses",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.431Z",
+            "modified": "2026-08-28T23:53:18.796Z",
+            "x_opencti_id": "3b60e5d2-5c23-41de-923c-a9b5fbad5b9c",
+            "x_opencti_type": "uses",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "intrusion-set--3e7c14c4-636b-57b8-bd6a-c807820811ee",
+            "target_ref": "attack-pattern--6d1b58a3-5555-5aeb-aafd-cb4954959403"
+        },
+        {
+            "id": "relationship--6b88ab60-94fb-515f-821d-a8d3438909d7",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.456Z",
+            "modified": "2026-08-28T23:20:53.971Z",
+            "x_opencti_id": "7ccce92d-1b58-47b6-ad8e-f9b036b9edfa",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "malware--bd2a08ce-4f6f-5670-a028-b1a0917b98a5",
+            "target_ref": "vulnerability--e3e0c8c6-ab16-5280-873e-34e3959498e6"
+        },
+        {
+            "id": "relationship--6f27dbdd-9df1-5d95-822c-e3c8f5b27dd4",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.481Z",
+            "modified": "2026-08-28T23:13:31.169Z",
+            "x_opencti_id": "6d8cd663-b65a-43d2-abbd-5d1064faee4f",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--54d0a3b7-e762-5d0e-9be6-e411fc44afe6",
+            "target_ref": "vulnerability--e6fb2099-cb43-5b3d-99ec-bc58bfc8f666"
+        },
+        {
+            "id": "relationship--72d8685a-d887-5fb6-9771-bdcd66879a4e",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.448Z",
+            "modified": "2026-08-28T22:54:02.362Z",
+            "x_opencti_id": "ad5093a3-0ca1-4d47-8474-81e8cea9ee3e",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "malware--bd2a08ce-4f6f-5670-a028-b1a0917b98a5",
+            "target_ref": "identity--a3a1e23d-8249-575e-86d4-2d691b08802d"
+        },
+        {
+            "id": "relationship--7388775a-125e-5b57-a84d-20d8d8385969",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.460Z",
+            "modified": "2026-08-28T23:03:52.785Z",
+            "x_opencti_id": "7ba3c602-047c-47c0-8f36-88d4c864ecd8",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--d6f7cbdd-188c-5618-a40d-eb149477cfa6",
+            "target_ref": "vulnerability--e6fb2099-cb43-5b3d-99ec-bc58bfc8f666"
+        },
+        {
+            "id": "relationship--75b07fb6-2146-5d1b-a319-94e1492d3c46",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.472Z",
+            "modified": "2026-08-28T23:47:11.218Z",
+            "x_opencti_id": "11cdca7e-fd2d-47cb-bdfd-904ee0aeb9b9",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--1cbf6f84-28e3-5d69-a77f-57e56896d150",
+            "target_ref": "vulnerability--d3782200-203f-5f9e-9a79-31ca1e6b29fa"
+        },
+        {
+            "id": "relationship--75e64928-ed3e-5508-8704-17a36f7af4f3",
+            "spec_version": "2.1",
+            "relationship_type": "uses",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.427Z",
+            "modified": "2026-08-28T23:26:59.417Z",
+            "x_opencti_id": "5b6258b1-87f5-492c-beed-764de4f76d66",
+            "x_opencti_type": "uses",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "intrusion-set--3e7c14c4-636b-57b8-bd6a-c807820811ee",
+            "target_ref": "attack-pattern--f9a2e379-c31f-5405-8206-bf777685109d"
+        },
+        {
+            "id": "relationship--78080ab8-6c41-5b89-bc94-87dab3105fa8",
+            "spec_version": "2.1",
+            "relationship_type": "uses",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.433Z",
+            "modified": "2026-08-28T22:55:42.266Z",
+            "x_opencti_id": "e217db7c-8179-4de9-91fb-a7044a385e52",
+            "x_opencti_type": "uses",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "intrusion-set--3e7c14c4-636b-57b8-bd6a-c807820811ee",
+            "target_ref": "attack-pattern--11c4608f-1ccc-523c-9077-ab3a9a1f120e"
+        },
+        {
+            "id": "relationship--7ac33f29-ad5e-570e-8088-b2f816ddf17d",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.459Z",
+            "modified": "2026-08-28T23:49:29.707Z",
+            "x_opencti_id": "a9a2f133-618b-409a-9676-349bd4ee3325",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--d6f7cbdd-188c-5618-a40d-eb149477cfa6",
+            "target_ref": "vulnerability--d3782200-203f-5f9e-9a79-31ca1e6b29fa"
+        },
+        {
+            "id": "relationship--7bcf1cef-337a-5175-8562-bd786271ccce",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.480Z",
+            "modified": "2026-08-28T23:15:12.877Z",
+            "x_opencti_id": "91cc1d26-c372-4017-a4d2-b3927fe0393e",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--54d0a3b7-e762-5d0e-9be6-e411fc44afe6",
+            "target_ref": "vulnerability--2b7fe3ef-7fb9-51a9-b2af-4442c87db7ba"
+        },
+        {
+            "id": "relationship--7cdf528c-4ef9-5f55-9fb9-5297f2e431e7",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.468Z",
+            "modified": "2026-08-28T23:04:01.392Z",
+            "x_opencti_id": "edbbd261-a982-4865-b5ed-f934fd98eccc",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--818a415b-8800-512c-8165-bd3a6bc4fb81",
+            "target_ref": "vulnerability--e6fb2099-cb43-5b3d-99ec-bc58bfc8f666"
+        },
+        {
+            "id": "relationship--7d54a328-026a-524f-94d5-4a9735aa6d10",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.461Z",
+            "modified": "2026-08-28T23:24:40.123Z",
+            "x_opencti_id": "b9b61ecd-4ffb-48d5-adba-077a43e167d3",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--d6f7cbdd-188c-5618-a40d-eb149477cfa6",
+            "target_ref": "vulnerability--8f1d33f0-95af-5eb6-9873-46cfc50df452"
+        },
+        {
+            "id": "relationship--813df17b-07d2-57f5-a899-c593469cdbd4",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.442Z",
+            "modified": "2026-08-28T22:53:34.610Z",
+            "x_opencti_id": "08d2c165-a0d4-459f-93dd-5466464f1d18",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "intrusion-set--3e7c14c4-636b-57b8-bd6a-c807820811ee",
+            "target_ref": "identity--dcacaabc-1244-51fd-8e75-59f4a6fe0aad"
+        },
+        {
+            "id": "relationship--82358623-8a34-5023-8696-96477cd8b4e5",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.457Z",
+            "modified": "2026-08-28T23:48:45.198Z",
+            "x_opencti_id": "1e735c44-8500-4b8f-b36a-974b10a46d57",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--f9a2e379-c31f-5405-8206-bf777685109d",
+            "target_ref": "vulnerability--2b7fe3ef-7fb9-51a9-b2af-4442c87db7ba"
+        },
+        {
+            "id": "relationship--82ea2c74-819b-5d47-ab31-08d417ab18de",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.463Z",
+            "modified": "2026-08-28T23:29:49.254Z",
+            "x_opencti_id": "ec91ed3c-f6ed-4cf4-8f9c-8c7104a688b5",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--52be38c2-7fe3-519b-a508-47905abf54ed",
+            "target_ref": "vulnerability--e6fb2099-cb43-5b3d-99ec-bc58bfc8f666"
+        },
+        {
+            "id": "relationship--847fcceb-15a8-529e-bd49-4d97aebbef96",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.478Z",
+            "modified": "2026-08-28T23:16:00.527Z",
+            "x_opencti_id": "f02151d5-8a55-4682-8509-f65155b7b344",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--6d1b58a3-5555-5aeb-aafd-cb4954959403",
+            "target_ref": "vulnerability--2b7fe3ef-7fb9-51a9-b2af-4442c87db7ba"
+        },
+        {
+            "id": "relationship--865482bf-3b72-5194-b045-78512a3cc4fd",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.451Z",
+            "modified": "2026-08-28T23:57:09.459Z",
+            "x_opencti_id": "4a7097ef-fadc-434d-8161-8167d4eb588a",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "intrusion-set--3e7c14c4-636b-57b8-bd6a-c807820811ee",
+            "target_ref": "vulnerability--d3782200-203f-5f9e-9a79-31ca1e6b29fa"
+        },
+        {
+            "id": "relationship--883e925b-3246-5805-815b-ba1e27701cfd",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.443Z",
+            "modified": "2026-08-28T22:54:12.020Z",
+            "x_opencti_id": "1e93e21d-3d53-4c41-97d5-87adafc8922c",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "intrusion-set--3e7c14c4-636b-57b8-bd6a-c807820811ee",
+            "target_ref": "identity--4554d2f3-c3dc-5f35-84ee-544eed1fded5"
+        },
+        {
+            "id": "relationship--891c598c-521e-5c6a-b8b1-89bb9c4083f4",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.453Z",
+            "modified": "2026-08-28T23:12:58.885Z",
+            "x_opencti_id": "5570b5a9-e2a2-4ea9-b591-c1f26bcea922",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "intrusion-set--3e7c14c4-636b-57b8-bd6a-c807820811ee",
+            "target_ref": "vulnerability--8f1d33f0-95af-5eb6-9873-46cfc50df452"
+        },
+        {
+            "id": "relationship--8bced23f-3901-52e4-86bc-9b8515219c03",
+            "spec_version": "2.1",
+            "relationship_type": "uses",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.439Z",
+            "modified": "2026-08-28T23:58:41.021Z",
+            "x_opencti_id": "40c6a71d-192c-4b63-bb06-dc220cabd06a",
+            "x_opencti_type": "uses",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "malware--bd2a08ce-4f6f-5670-a028-b1a0917b98a5",
+            "target_ref": "attack-pattern--11c4608f-1ccc-523c-9077-ab3a9a1f120e"
+        },
+        {
+            "id": "relationship--914a1649-79bf-5aa0-8e08-7226526da64f",
+            "spec_version": "2.1",
+            "relationship_type": "uses",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.419Z",
+            "modified": "2026-08-28T23:58:47.919Z",
+            "x_opencti_id": "675571f0-e6d9-4855-957a-f50d328f2614",
+            "x_opencti_type": "uses",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "intrusion-set--3e7c14c4-636b-57b8-bd6a-c807820811ee",
+            "target_ref": "malware--bd2a08ce-4f6f-5670-a028-b1a0917b98a5"
+        },
+        {
+            "id": "relationship--95cddfc8-697d-51a2-beb4-374523e77586",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.461Z",
+            "modified": "2026-08-28T23:47:17.687Z",
+            "x_opencti_id": "7189efbb-3246-4950-a49e-8b5295910729",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--d6f7cbdd-188c-5618-a40d-eb149477cfa6",
+            "target_ref": "vulnerability--e3e0c8c6-ab16-5280-873e-34e3959498e6"
+        },
+        {
+            "id": "relationship--99722b5f-793f-53b0-9a6a-8135616739cf",
+            "spec_version": "2.1",
+            "relationship_type": "uses",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.434Z",
+            "modified": "2026-08-28T23:17:40.121Z",
+            "x_opencti_id": "550effbc-b000-453b-906d-276d7a9bffdd",
+            "x_opencti_type": "uses",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "malware--bd2a08ce-4f6f-5670-a028-b1a0917b98a5",
+            "target_ref": "attack-pattern--52be38c2-7fe3-519b-a508-47905abf54ed"
+        },
+        {
+            "id": "relationship--9a3fcbc0-19ff-5812-a3b6-fd5a9601ab74",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.470Z",
+            "modified": "2026-08-28T23:56:25.653Z",
+            "x_opencti_id": "812da5a0-1408-486e-a087-3f8a5326807d",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--f19988ae-759e-51a5-b4ce-3b1f922d97cf",
+            "target_ref": "vulnerability--d3782200-203f-5f9e-9a79-31ca1e6b29fa"
+        },
+        {
+            "id": "relationship--9a7405fc-10e0-5840-b3b1-f5223a993370",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.477Z",
+            "modified": "2026-08-28T23:51:09.495Z",
+            "x_opencti_id": "1936b3a5-3e8b-469e-99ef-64c7e0689e67",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--d041e624-3991-5138-9544-d3ba2ce68ff7",
+            "target_ref": "vulnerability--e3e0c8c6-ab16-5280-873e-34e3959498e6"
+        },
+        {
+            "id": "relationship--9a96064b-99c8-58e9-aaf6-2b4313b2b9d6",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.477Z",
+            "modified": "2026-08-28T23:46:40.177Z",
+            "x_opencti_id": "d97d353d-522e-4407-ad5f-7742587e061f",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--6d1b58a3-5555-5aeb-aafd-cb4954959403",
+            "target_ref": "vulnerability--d3782200-203f-5f9e-9a79-31ca1e6b29fa"
+        },
+        {
+            "id": "relationship--9b1e96e4-d433-5c01-ac78-c822affc8624",
+            "spec_version": "2.1",
+            "relationship_type": "uses",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:39:15.999Z",
+            "modified": "2026-08-28T22:54:38.670Z",
+            "x_opencti_id": "c764ff0f-0457-471a-bb03-48c6c2e14cd4",
+            "x_opencti_type": "uses",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "intrusion-set--3e7c14c4-636b-57b8-bd6a-c807820811ee",
+            "target_ref": "attack-pattern--9c791f68-2f7c-5afc-ad8e-f67307edefd6"
+        },
+        {
+            "id": "relationship--9bcfa588-c66a-57be-98ec-6b694d88fad3",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.471Z",
+            "modified": "2026-08-28T23:27:34.444Z",
+            "x_opencti_id": "b0ecb720-69c5-4554-bb2a-e96f0c4867ac",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--f19988ae-759e-51a5-b4ce-3b1f922d97cf",
+            "target_ref": "vulnerability--8f1d33f0-95af-5eb6-9873-46cfc50df452"
+        },
+        {
+            "id": "relationship--a130e8c2-88fa-563a-b55b-1e3b8b44cb49",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.478Z",
+            "modified": "2026-08-28T22:54:24.849Z",
+            "x_opencti_id": "9958dc6e-df89-4adb-bf42-52b277fbd3c2",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--6d1b58a3-5555-5aeb-aafd-cb4954959403",
+            "target_ref": "vulnerability--e6fb2099-cb43-5b3d-99ec-bc58bfc8f666"
+        },
+        {
+            "id": "relationship--adae040d-7aed-5f9b-9a0a-241f8e5a2793",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.483Z",
+            "modified": "2026-08-28T23:08:56.261Z",
+            "x_opencti_id": "680d37de-840e-458a-a7ef-0ed54eec7a2a",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--11c4608f-1ccc-523c-9077-ab3a9a1f120e",
+            "target_ref": "vulnerability--e6fb2099-cb43-5b3d-99ec-bc58bfc8f666"
+        },
+        {
+            "id": "relationship--b031f909-3b72-569a-ba0a-b84e4c9d146d",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.470Z",
+            "modified": "2026-08-28T23:16:47.357Z",
+            "x_opencti_id": "a847c9ef-2f53-4bd9-9ad7-af7fa82066c4",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--f19988ae-759e-51a5-b4ce-3b1f922d97cf",
+            "target_ref": "vulnerability--2b7fe3ef-7fb9-51a9-b2af-4442c87db7ba"
+        },
+        {
+            "id": "relationship--b05a20a8-a829-5d89-9abc-5be549ecc159",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.462Z",
+            "modified": "2026-08-28T23:21:15.432Z",
+            "x_opencti_id": "a3a646ea-25e8-4180-8bfa-994c2512c97a",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--52be38c2-7fe3-519b-a508-47905abf54ed",
+            "target_ref": "vulnerability--2b7fe3ef-7fb9-51a9-b2af-4442c87db7ba"
+        },
+        {
+            "id": "relationship--b128dc8b-26c4-563a-af2a-f1a2d88c8500",
+            "spec_version": "2.1",
+            "relationship_type": "uses",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.436Z",
+            "modified": "2026-08-28T22:58:58.441Z",
+            "x_opencti_id": "4c7a870a-915a-4f92-9d43-554b8e2527da",
+            "x_opencti_type": "uses",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "malware--bd2a08ce-4f6f-5670-a028-b1a0917b98a5",
+            "target_ref": "attack-pattern--1cbf6f84-28e3-5d69-a77f-57e56896d150"
+        },
+        {
+            "id": "relationship--b4b32791-d33f-5e54-ac4d-6db22f288887",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.444Z",
+            "modified": "2026-08-28T22:53:37.492Z",
+            "x_opencti_id": "c923a4c2-b72e-40f8-b0ce-e769e5be31e1",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "intrusion-set--3e7c14c4-636b-57b8-bd6a-c807820811ee",
+            "target_ref": "identity--3b7bc57f-b0b6-5dc2-a816-6406ae1d6da1"
+        },
+        {
+            "id": "relationship--b8077a54-ade1-50ad-ad58-1cb325654a08",
+            "spec_version": "2.1",
+            "relationship_type": "uses",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.429Z",
+            "modified": "2026-08-28T23:07:57.876Z",
+            "x_opencti_id": "b3c119b9-7beb-461b-bb3e-667e92136f48",
+            "x_opencti_type": "uses",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "intrusion-set--3e7c14c4-636b-57b8-bd6a-c807820811ee",
+            "target_ref": "attack-pattern--818a415b-8800-512c-8165-bd3a6bc4fb81"
+        },
+        {
+            "id": "relationship--baf6bf91-da9b-538c-8a02-3374c009f36c",
+            "spec_version": "2.1",
+            "relationship_type": "uses",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.437Z",
+            "modified": "2026-08-28T23:13:06.192Z",
+            "x_opencti_id": "30290f75-55bb-494f-abac-abfeda53d309",
+            "x_opencti_type": "uses",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "malware--bd2a08ce-4f6f-5670-a028-b1a0917b98a5",
+            "target_ref": "attack-pattern--d041e624-3991-5138-9544-d3ba2ce68ff7"
+        },
+        {
+            "id": "relationship--bdab1c8d-ca2f-5d61-9b03-e311656dda97",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.458Z",
+            "modified": "2026-08-28T22:54:46.713Z",
+            "x_opencti_id": "b9122fb6-867c-4fe5-8407-32703ccaf918",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--f9a2e379-c31f-5405-8206-bf777685109d",
+            "target_ref": "vulnerability--8f1d33f0-95af-5eb6-9873-46cfc50df452"
+        },
+        {
+            "id": "relationship--c1b86623-c8fa-5869-baa1-b16732d62e43",
+            "spec_version": "2.1",
+            "relationship_type": "uses",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.430Z",
+            "modified": "2026-08-28T23:56:22.413Z",
+            "x_opencti_id": "fd5eabd3-fadb-4ddf-aa6d-20dfc324b154",
+            "x_opencti_type": "uses",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "intrusion-set--3e7c14c4-636b-57b8-bd6a-c807820811ee",
+            "target_ref": "attack-pattern--1cbf6f84-28e3-5d69-a77f-57e56896d150"
+        },
+        {
+            "id": "relationship--c582ba0e-05f3-57e7-9bb9-cceab63f87c4",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.479Z",
+            "modified": "2026-08-28T23:26:16.232Z",
+            "x_opencti_id": "7ec92997-1fdb-4d84-a40f-7805d2385a31",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--6d1b58a3-5555-5aeb-aafd-cb4954959403",
+            "target_ref": "vulnerability--e3e0c8c6-ab16-5280-873e-34e3959498e6"
+        },
+        {
+            "id": "relationship--c68fa9ed-a700-55b6-903c-a76431fdbdd6",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.469Z",
+            "modified": "2026-08-28T23:20:34.263Z",
+            "x_opencti_id": "0d290232-8f8a-4570-8e23-b417d8efa0ab",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--818a415b-8800-512c-8165-bd3a6bc4fb81",
+            "target_ref": "vulnerability--e3e0c8c6-ab16-5280-873e-34e3959498e6"
+        },
+        {
+            "id": "relationship--cb4bd5cc-6c01-5fee-a104-9c8744718cb8",
+            "spec_version": "2.1",
+            "relationship_type": "uses",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.427Z",
+            "modified": "2026-08-28T23:10:57.772Z",
+            "x_opencti_id": "84e54e37-505e-4c07-9eff-e8860a1362ed",
+            "x_opencti_type": "uses",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "intrusion-set--3e7c14c4-636b-57b8-bd6a-c807820811ee",
+            "target_ref": "attack-pattern--d6f7cbdd-188c-5618-a40d-eb149477cfa6"
+        },
+        {
+            "id": "relationship--ce4b24b9-9d21-5944-837c-3e7202684c91",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.446Z",
+            "modified": "2026-08-28T22:53:54.594Z",
+            "x_opencti_id": "d0540e2f-251a-48fc-9af5-ee298cc09232",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "malware--bd2a08ce-4f6f-5670-a028-b1a0917b98a5",
+            "target_ref": "identity--9d697b63-6ae0-5ddb-ae26-e3d6e03302e1"
+        },
+        {
+            "id": "relationship--d0d99799-3b2a-5f94-a7ce-aa0bda6003b8",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.457Z",
+            "modified": "2026-08-28T23:22:46.119Z",
+            "x_opencti_id": "04e66c23-a13e-4dd9-bfad-416b567e9fbb",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--f9a2e379-c31f-5405-8206-bf777685109d",
+            "target_ref": "vulnerability--e6fb2099-cb43-5b3d-99ec-bc58bfc8f666"
+        },
+        {
+            "id": "relationship--d29cb270-1599-5e52-863a-d72f5ae6f9f8",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.443Z",
+            "modified": "2026-08-28T22:54:08.372Z",
+            "x_opencti_id": "20e2e802-8b2c-42dc-81de-e405ee10e263",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "intrusion-set--3e7c14c4-636b-57b8-bd6a-c807820811ee",
+            "target_ref": "identity--9d697b63-6ae0-5ddb-ae26-e3d6e03302e1"
+        },
+        {
+            "id": "relationship--d4103002-3ccc-566f-8c38-8a39f64c85f7",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.479Z",
+            "modified": "2026-08-28T23:30:53.554Z",
+            "x_opencti_id": "96fd7957-f037-464d-82f8-63fb6b77e6c1",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--54d0a3b7-e762-5d0e-9be6-e411fc44afe6",
+            "target_ref": "vulnerability--d3782200-203f-5f9e-9a79-31ca1e6b29fa"
+        },
+        {
+            "id": "relationship--d6a0a751-dcdf-57dd-8401-369422a5401d",
+            "spec_version": "2.1",
+            "relationship_type": "uses",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.434Z",
+            "modified": "2026-08-28T23:01:31.222Z",
+            "x_opencti_id": "8fa41963-7510-4980-9916-dfcae6570499",
+            "x_opencti_type": "uses",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "malware--bd2a08ce-4f6f-5670-a028-b1a0917b98a5",
+            "target_ref": "attack-pattern--d6f7cbdd-188c-5618-a40d-eb149477cfa6"
+        },
+        {
+            "id": "relationship--d6a62b7b-6065-51fb-8182-e69f5af79ad4",
+            "spec_version": "2.1",
+            "relationship_type": "uses",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.436Z",
+            "modified": "2026-08-28T23:13:10.614Z",
+            "x_opencti_id": "6e4fb65b-8d2f-4f88-9a75-0dc6e4e671c7",
+            "x_opencti_type": "uses",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "malware--bd2a08ce-4f6f-5670-a028-b1a0917b98a5",
+            "target_ref": "attack-pattern--f19988ae-759e-51a5-b4ce-3b1f922d97cf"
+        },
+        {
+            "id": "relationship--d840cba1-453e-597d-8a8a-43aa684aec90",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.469Z",
+            "modified": "2026-08-28T23:56:04.823Z",
+            "x_opencti_id": "e87a5351-e649-4f91-9f00-c2f9b1cc7048",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--818a415b-8800-512c-8165-bd3a6bc4fb81",
+            "target_ref": "vulnerability--8f1d33f0-95af-5eb6-9873-46cfc50df452"
+        },
+        {
+            "id": "relationship--d9e0dd72-106b-52a1-9f60-27a270bc7b4c",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.462Z",
+            "modified": "2026-08-28T23:02:31.466Z",
+            "x_opencti_id": "8df632ab-7891-4b16-9a8f-fca110eb55e1",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--52be38c2-7fe3-519b-a508-47905abf54ed",
+            "target_ref": "vulnerability--d3782200-203f-5f9e-9a79-31ca1e6b29fa"
+        },
+        {
+            "id": "relationship--da209fe6-3ab0-5be6-a4bd-8585ce9c964b",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.475Z",
+            "modified": "2026-08-28T22:56:45.142Z",
+            "x_opencti_id": "ebaffe03-6653-4ea7-a138-d40b37bf119c",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--1cbf6f84-28e3-5d69-a77f-57e56896d150",
+            "target_ref": "vulnerability--e3e0c8c6-ab16-5280-873e-34e3959498e6"
+        },
+        {
+            "id": "relationship--da2b0899-efc0-5ae3-81cf-21f0924d505a",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.467Z",
+            "modified": "2026-08-28T23:54:18.971Z",
+            "x_opencti_id": "0c0388fb-b5b9-4516-b15f-0ad1153a617d",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--818a415b-8800-512c-8165-bd3a6bc4fb81",
+            "target_ref": "vulnerability--d3782200-203f-5f9e-9a79-31ca1e6b29fa"
+        },
+        {
+            "id": "relationship--e08475c4-3edb-5d93-a9d6-9e510afe0da5",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.476Z",
+            "modified": "2026-08-28T23:15:08.389Z",
+            "x_opencti_id": "809e2c10-dd2a-4784-9739-edf613947ebe",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--d041e624-3991-5138-9544-d3ba2ce68ff7",
+            "target_ref": "vulnerability--2b7fe3ef-7fb9-51a9-b2af-4442c87db7ba"
+        },
+        {
+            "id": "relationship--e08f65ef-fdb6-533a-a21a-96a9144dbe04",
+            "spec_version": "2.1",
+            "relationship_type": "uses",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.435Z",
+            "modified": "2026-08-28T23:00:13.765Z",
+            "x_opencti_id": "79933d42-59b5-40ca-b165-e8c1caf3468c",
+            "x_opencti_type": "uses",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "malware--bd2a08ce-4f6f-5670-a028-b1a0917b98a5",
+            "target_ref": "attack-pattern--9c791f68-2f7c-5afc-ad8e-f67307edefd6"
+        },
+        {
+            "id": "relationship--e2693c36-2399-5138-bfad-e9e90f96bc10",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.442Z",
+            "modified": "2026-08-28T22:54:12.460Z",
+            "x_opencti_id": "e70f8ec1-5cfb-42f8-ae82-43cbf2bed1d8",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "intrusion-set--3e7c14c4-636b-57b8-bd6a-c807820811ee",
+            "target_ref": "identity--283d4ea0-b6f1-5421-bdab-117a33fdb2b7"
+        },
+        {
+            "id": "relationship--e51183c0-0e29-5636-9ee4-3d92ebdac3fc",
+            "spec_version": "2.1",
+            "relationship_type": "uses",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.433Z",
+            "modified": "2026-08-28T22:57:44.349Z",
+            "x_opencti_id": "018fb2d1-06ac-41be-ab38-3015b512ccb6",
+            "x_opencti_type": "uses",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "malware--bd2a08ce-4f6f-5670-a028-b1a0917b98a5",
+            "target_ref": "attack-pattern--f9a2e379-c31f-5405-8206-bf777685109d"
+        },
+        {
+            "id": "relationship--e7f1aaa4-3e5e-5873-81a4-9b2323cbc541",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.446Z",
+            "modified": "2026-08-28T22:54:11.465Z",
+            "x_opencti_id": "e7bd94cf-b5f2-4e9f-96cc-b50f72ada923",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "malware--bd2a08ce-4f6f-5670-a028-b1a0917b98a5",
+            "target_ref": "identity--4554d2f3-c3dc-5f35-84ee-544eed1fded5"
+        },
+        {
+            "id": "relationship--eccb0616-5ed6-5369-8b0e-eb2d19266559",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.464Z",
+            "modified": "2026-08-28T23:55:07.867Z",
+            "x_opencti_id": "ad3442cb-d8d0-4b75-8246-edb6451455a1",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--52be38c2-7fe3-519b-a508-47905abf54ed",
+            "target_ref": "vulnerability--e3e0c8c6-ab16-5280-873e-34e3959498e6"
+        },
+        {
+            "id": "relationship--ee0114fc-d8c7-5a77-a181-b211caac44d2",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.474Z",
+            "modified": "2026-08-28T23:27:40.664Z",
+            "x_opencti_id": "59506960-11ac-4ea2-81c4-2a0ebb84c0ed",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--1cbf6f84-28e3-5d69-a77f-57e56896d150",
+            "target_ref": "vulnerability--e6fb2099-cb43-5b3d-99ec-bc58bfc8f666"
+        },
+        {
+            "id": "relationship--f2ce33ec-006f-50c5-808f-03d44ff09854",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.454Z",
+            "modified": "2026-08-28T23:10:09.589Z",
+            "x_opencti_id": "541091a8-aa8f-4c9f-bceb-4226e2c4a6a2",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "malware--bd2a08ce-4f6f-5670-a028-b1a0917b98a5",
+            "target_ref": "vulnerability--d3782200-203f-5f9e-9a79-31ca1e6b29fa"
+        },
+        {
+            "id": "relationship--f741a7be-f74d-520a-8028-4a42d0c30ff3",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.476Z",
+            "modified": "2026-08-28T23:30:29.307Z",
+            "x_opencti_id": "e53c3584-2f73-4616-b7a7-6e769eb0f2bb",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--d041e624-3991-5138-9544-d3ba2ce68ff7",
+            "target_ref": "vulnerability--e6fb2099-cb43-5b3d-99ec-bc58bfc8f666"
+        },
+        {
+            "id": "relationship--f80cec0e-b3cd-5306-8b93-6d578c2e9ad0",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.482Z",
+            "modified": "2026-08-28T23:03:14.791Z",
+            "x_opencti_id": "90666a8f-022f-45e6-b060-31f97859eada",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--11c4608f-1ccc-523c-9077-ab3a9a1f120e",
+            "target_ref": "vulnerability--2b7fe3ef-7fb9-51a9-b2af-4442c87db7ba"
+        },
+        {
+            "id": "relationship--f9169546-e94f-5577-814f-fff05da3a127",
+            "spec_version": "2.1",
+            "relationship_type": "targets",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.456Z",
+            "modified": "2026-08-28T23:22:31.548Z",
+            "x_opencti_id": "e368cc79-bc2d-4726-9e42-194de0d77ddb",
+            "x_opencti_type": "targets",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "attack-pattern--f9a2e379-c31f-5405-8206-bf777685109d",
+            "target_ref": "vulnerability--d3782200-203f-5f9e-9a79-31ca1e6b29fa"
+        },
+        {
+            "id": "relationship--fc7a2f71-c321-574f-b02d-103493871202",
+            "spec_version": "2.1",
+            "relationship_type": "uses",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:39:16.003Z",
+            "modified": "2026-08-28T23:26:07.563Z",
+            "x_opencti_id": "0a01d123-1888-415e-bf63-e096114af0ce",
+            "x_opencti_type": "uses",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "intrusion-set--3e7c14c4-636b-57b8-bd6a-c807820811ee",
+            "target_ref": "attack-pattern--54d0a3b7-e762-5d0e-9be6-e411fc44afe6"
+        },
+        {
+            "id": "relationship--feb29836-a76b-5953-8100-1e9805b170b3",
+            "spec_version": "2.1",
+            "relationship_type": "uses",
+            "revoked": false,
+            "confidence": 100,
+            "lang": "en",
+            "created": "2026-03-05T09:44:53.428Z",
+            "modified": "2026-08-28T23:11:44.118Z",
+            "x_opencti_id": "dd47bf3d-7826-402d-8ea9-40b6aa382346",
+            "x_opencti_type": "uses",
+            "type": "relationship",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "source_ref": "intrusion-set--3e7c14c4-636b-57b8-bd6a-c807820811ee",
+            "target_ref": "attack-pattern--52be38c2-7fe3-519b-a508-47905abf54ed"
+        },
+        {
+            "id": "vulnerability--2b7fe3ef-7fb9-51a9-b2af-4442c87db7ba",
+            "spec_version": "2.1",
+            "revoked": false,
+            "confidence": 100,
+            "created": "2025-01-07T00:00:00.000Z",
+            "modified": "2026-08-30T00:25:27.013Z",
+            "name": "CVE-2024-41713",
+            "description": "Mitel MiCollab contains a path traversal vulnerability that could allow an attacker to gain unauthorized and unauthenticated access. This vulnerability can be chained with CVE-2024-55550, which allows an unauthenticated, remote attacker to read arbitrary files on the server.",
+            "x_opencti_cisa_kev": true,
+            "external_references": [
+                {
+                    "source_name": "NIST NVD",
+                    "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-41713",
+                    "external_id": "CVE-2024-41713"
+                }
+            ],
+            "x_opencti_id": "4f5872ed-b41d-403e-976e-b36ad4deaa44",
+            "x_opencti_type": "Vulnerability",
+            "type": "vulnerability",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "id": "vulnerability--8f1d33f0-95af-5eb6-9873-46cfc50df452",
+            "spec_version": "2.1",
+            "revoked": false,
+            "confidence": 100,
+            "created": "2025-02-12T21:15:16.290Z",
+            "modified": "2026-08-30T01:47:12.382Z",
+            "name": "CVE-2025-0108",
+            "description": "An authentication bypass in the Palo Alto Networks PAN-OS software enables an unauthenticated attacker with network access to the management web interface to bypass the authentication otherwise required by the PAN-OS management web interface and invoke certain PHP scripts. While invoking these PHP scripts does not enable remote code execution, it can negatively impact integrity and confidentiality of PAN-OS.\n\nYou can greatly reduce the risk of this issue by restricting access to the management web interface to only trusted internal IP addresses according to our recommended  best practices deployment guidelines https://live.paloaltonetworks.com/t5/community-blogs/tips-amp-tricks-how-to-secure-the-management-access-of-your-palo/ba-p/464431 .\n\nThis issue does not affect Cloud NGFW or Prisma Access software.",
+            "x_opencti_cvss_vector_string": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+            "x_opencti_cvss_base_score": 9.1,
+            "x_opencti_cvss_base_severity": "CRITICAL",
+            "x_opencti_cvss_attack_vector": "Network",
+            "x_opencti_cvss_attack_complexity": "Low",
+            "x_opencti_cvss_privileges_required": "None",
+            "x_opencti_cvss_user_interaction": "None",
+            "x_opencti_cvss_scope": "Unchanged",
+            "x_opencti_cvss_confidentiality_impact": "High",
+            "x_opencti_cvss_integrity_impact": "High",
+            "x_opencti_cvss_availability_impact": "None",
+            "x_opencti_cvss_v4_vector_string": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N",
+            "x_opencti_cvss_v4_base_score": 8.8,
+            "x_opencti_cvss_v4_base_severity": "HIGH",
+            "x_opencti_cvss_v4_attack_vector": "Network",
+            "x_opencti_cvss_v4_attack_complexity": "Low",
+            "x_opencti_cvss_v4_attack_requirements": "None",
+            "x_opencti_cvss_v4_privileges_required": "None",
+            "x_opencti_cvss_v4_user_interaction": "None",
+            "x_opencti_cvss_v4_confidentiality_impact_v": "High",
+            "x_opencti_cvss_v4_confidentiality_impact_s": "None",
+            "x_opencti_cvss_v4_integrity_impact_v": "Low",
+            "x_opencti_cvss_v4_integrity_impact_s": "None",
+            "x_opencti_cvss_v4_availability_impact_v": "None",
+            "x_opencti_cvss_v4_availability_impact_s": "None",
+            "x_opencti_cwe": [
+                "CWE-306"
+            ],
+            "x_opencti_cisa_kev": true,
+            "external_references": [
+                {
+                    "source_name": "psirt@paloaltonetworks.com",
+                    "url": "https://security.paloaltonetworks.com/CVE-2025-0108"
+                },
+                {
+                    "source_name": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+                    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-0108"
+                },
+                {
+                    "source_name": "af854a3a-2127-422b-91ae-364da2661108",
+                    "url": "https://github.com/iSee857/CVE-2025-0108-PoC"
+                },
+                {
+                    "source_name": "NIST NVD",
+                    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-0108",
+                    "external_id": "CVE-2025-0108"
+                },
+                {
+                    "source_name": "af854a3a-2127-422b-91ae-364da2661108",
+                    "url": "https://www.darkreading.com/remote-workforce/patch-now-cisa-researchers-warn-palo-alto-flaw-exploited-wild"
+                },
+                {
+                    "source_name": "af854a3a-2127-422b-91ae-364da2661108",
+                    "url": "https://www.theregister.com/2025/02/19/palo_alto_firewall_attack/"
+                },
+                {
+                    "source_name": "af854a3a-2127-422b-91ae-364da2661108",
+                    "url": "https://slcyber.io/blog/nginx-apache-path-confusion-to-auth-bypass-in-pan-os/"
+                },
+                {
+                    "source_name": "af854a3a-2127-422b-91ae-364da2661108",
+                    "url": "https://www.securityweek.com/palo-alto-networks-confirms-exploitation-of-firewall-vulnerability/"
+                },
+                {
+                    "source_name": "af854a3a-2127-422b-91ae-364da2661108",
+                    "url": "https://www.bleepingcomputer.com/news/security/palo-alto-networks-tags-new-firewall-bug-as-exploited-in-attacks/"
+                }
+            ],
+            "x_opencti_id": "b6bc7ebf-5f94-4b4e-bdca-bcadc32717c6",
+            "x_opencti_type": "Vulnerability",
+            "type": "vulnerability",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "id": "vulnerability--d3782200-203f-5f9e-9a79-31ca1e6b29fa",
+            "spec_version": "2.1",
+            "revoked": false,
+            "confidence": 100,
+            "created": "2026-03-05T09:44:53.448Z",
+            "modified": "2026-08-28T22:53:05.275Z",
+            "name": "CVE-2024-10914",
+            "x_opencti_cisa_kev": false,
+            "external_references": [
+                {
+                    "source_name": "NIST NVD",
+                    "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-10914",
+                    "external_id": "CVE-2024-10914"
+                }
+            ],
+            "x_opencti_id": "7b4d7c0c-09c4-4751-b639-8d9de779d4f6",
+            "x_opencti_type": "Vulnerability",
+            "type": "vulnerability",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "id": "vulnerability--e3e0c8c6-ab16-5280-873e-34e3959498e6",
+            "spec_version": "2.1",
+            "revoked": false,
+            "confidence": 100,
+            "created": "2025-02-11T17:15:34.867Z",
+            "modified": "2026-08-30T01:45:53.437Z",
+            "name": "CVE-2025-24472",
+            "description": "An\u00a0Authentication Bypass Using an Alternate Path or Channel vulnerability [CWE-288] affecting FortiOS 7.0.0 through 7.0.16 and FortiProxy 7.2.0 through 7.2.12, 7.0.0 through 7.0.19 may allow a remote unauthenticated attacker with prior knowledge of upstream and downstream devices serial numbers to gain super-admin privileges on the downstream device, if the Security Fabric is enabled, via crafted CSF proxy requests.",
+            "x_opencti_cvss_vector_string": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "x_opencti_cvss_base_score": 8.1,
+            "x_opencti_cvss_base_severity": "HIGH",
+            "x_opencti_cvss_attack_vector": "Network",
+            "x_opencti_cvss_attack_complexity": "High",
+            "x_opencti_cvss_privileges_required": "None",
+            "x_opencti_cvss_user_interaction": "None",
+            "x_opencti_cvss_scope": "Unchanged",
+            "x_opencti_cvss_confidentiality_impact": "High",
+            "x_opencti_cvss_integrity_impact": "High",
+            "x_opencti_cvss_availability_impact": "High",
+            "x_opencti_cwe": [
+                "CWE-288"
+            ],
+            "x_opencti_cisa_kev": true,
+            "external_references": [
+                {
+                    "source_name": "psirt@fortinet.com",
+                    "url": "https://fortiguard.fortinet.com/psirt/FG-IR-24-535"
+                },
+                {
+                    "source_name": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+                    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-24472"
+                },
+                {
+                    "source_name": "NIST NVD",
+                    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-24472",
+                    "external_id": "CVE-2025-24472"
+                }
+            ],
+            "x_opencti_id": "1723b0c6-dd1c-4718-a4cf-7b7775dcbfb2",
+            "x_opencti_type": "Vulnerability",
+            "type": "vulnerability",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "id": "vulnerability--e6fb2099-cb43-5b3d-99ec-bc58bfc8f666",
+            "spec_version": "2.1",
+            "revoked": false,
+            "confidence": 100,
+            "created": "2025-01-14T00:00:00.000Z",
+            "modified": "2026-08-30T01:00:56.355Z",
+            "name": "CVE-2024-55591",
+            "description": "An\u00a0Authentication Bypass Using an Alternate Path or Channel vulnerability [CWE-288] affecting FortiOS version 7.0.0 through 7.0.16 and FortiProxy version 7.0.0 through 7.0.19 and 7.2.0 through 7.2.12 allows a remote attacker to gain super-admin privileges via crafted requests to\u00a0Node.js websocket module.",
+            "x_opencti_cvss_vector_string": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "x_opencti_cvss_base_score": 9.8,
+            "x_opencti_cvss_base_severity": "CRITICAL",
+            "x_opencti_cvss_attack_vector": "Network",
+            "x_opencti_cvss_attack_complexity": "Low",
+            "x_opencti_cvss_privileges_required": "None",
+            "x_opencti_cvss_user_interaction": "None",
+            "x_opencti_cvss_scope": "Unchanged",
+            "x_opencti_cvss_confidentiality_impact": "High",
+            "x_opencti_cvss_integrity_impact": "High",
+            "x_opencti_cvss_availability_impact": "High",
+            "x_opencti_cwe": [
+                "CWE-288"
+            ],
+            "x_opencti_cisa_kev": true,
+            "external_references": [
+                {
+                    "source_name": "NIST NVD",
+                    "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-55591",
+                    "external_id": "CVE-2024-55591"
+                },
+                {
+                    "source_name": "psirt@fortinet.com",
+                    "url": "https://fortiguard.fortinet.com/psirt/FG-IR-24-535"
+                },
+                {
+                    "source_name": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+                    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-55591"
+                }
+            ],
+            "x_opencti_id": "0781d15e-8f8b-47b4-b98b-8e83ede06a86",
+            "x_opencti_type": "Vulnerability",
+            "type": "vulnerability",
+            "created_by_ref": "identity--e52b2fa3-2af0-5e53-ad38-17d54b3d61cb",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        }
+    ]
+}

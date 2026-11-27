@@ -1,0 +1,19 @@
+# CQ5, relasi berbukti: laporan yang mengaitkan CVE-2025-8088 dengan penyerang sebelum tanggal masuk KEV.
+PREFIX ev: <http://example.org/tesis/ev#>
+PREFIX exp: <http://example.org/tesis/exp#>
+PREFIX attack: <http://w3id.org/sepses/vocab/ref/attack#>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX cve: <http://w3id.org/sepses/vocab/ref/cve#>
+PREFIX cwe: <http://w3id.org/sepses/vocab/ref/cwe#>
+PREFIX capec: <http://w3id.org/sepses/vocab/ref/capec#>
+PREFIX cpe: <http://w3id.org/sepses/vocab/ref/cpe#>
+PREFIX kev: <http://w3id.org/sepses/vocab/ref/kev#>
+PREFIX r: <http://w3id.org/sepses/resource/cve/>
+PREFIX res: <http://example.org/tesis/resource/>
+SELECT ?terbit ?aktor ?judul WHERE {
+  ?rel a ev:EvidencedRelationship ; attack:hasSourceRef ?a ; attack:hasTargetRef r:CVE-2025-8088 ; ev:reportedIn ?lap .
+  ?a a attack:AdversaryGroup ; dct:title ?aktor . ?lap dct:title ?judul ; dct:issued ?terbit .
+  r:CVE-2025-8088 kev:hasEntry ?e . ?e kev:dateAdded ?masuk .
+  FILTER(?terbit < ?masuk)
+}
